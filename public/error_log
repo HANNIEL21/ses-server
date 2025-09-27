@@ -1,0 +1,3 @@
+[08-Sep-2025 11:40:27 UTC] PHP Warning:  session_start(): open(/var/cpanel/php/sessions/alt-php80/sess_5ktmhss6motjeono1jks638b56, O_RDWR) failed: No such file or directory (2) in /home/rsuedun2/public_html/ses.rsu.edu.ng/ses_server/src/controllers/AuthController.php on line 31
+[08-Sep-2025 11:40:27 UTC] PHP Warning:  session_start(): Failed to read session data: files (path: /var/cpanel/php/sessions/alt-php80) in /home/rsuedun2/public_html/ses.rsu.edu.ng/ses_server/src/controllers/AuthController.php on line 31
+[08-Sep-2025 11:40:27 UTC] PHP Warning:  session_regenerate_id(): Session ID cannot be regenerated when there is no active session in /home/rsuedun2/public_html/ses.rsu.edu.ng/ses_server/src/controllers/AuthController.php on line 102

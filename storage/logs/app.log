@@ -1,0 +1,1107 @@
+[2025-08-05 04:33:31] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-05 04:33:31","ip":"::1"}
+[2025-08-05 04:33:31] [INFO] Route matched: /api/login
+[2025-08-05 04:33:31] [INFO] User logged in: dhanniel21@gmail.com
+[2025-08-05 04:35:46] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/me","time":"2025-08-05 04:35:46","ip":"::1"}
+[2025-08-05 04:35:46] [INFO] Route matched: /api/me
+[2025-08-05 04:35:46] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"::1","user_agent":"HTTPie"}
+[2025-08-05 04:38:13] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/me","time":"2025-08-05 04:38:13","ip":"::1"}
+[2025-08-05 04:38:13] [INFO] Route matched: /api/me
+[2025-08-05 04:38:13] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"::1","user_agent":"HTTPie"}
+[2025-08-05 04:39:41] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/me","time":"2025-08-05 04:39:41","ip":"::1"}
+[2025-08-05 04:39:41] [INFO] Route matched: /api/me
+[2025-08-05 04:39:41] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"::1","user_agent":"HTTPie"}
+[2025-08-05 04:40:14] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/me","time":"2025-08-05 04:40:14","ip":"::1"}
+[2025-08-05 04:40:14] [INFO] Route matched: /api/me
+[2025-08-05 04:40:14] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"::1","user_agent":"HTTPie"}
+[2025-08-05 04:40:44] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/me","time":"2025-08-05 04:40:44","ip":"::1"}
+[2025-08-05 04:40:44] [INFO] Route matched: /api/me
+[2025-08-05 04:40:44] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"::1","user_agent":"HTTPie"}
+[2025-08-05 04:41:09] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-05 04:41:09","ip":"::1"}
+[2025-08-05 04:41:09] [INFO] Route matched: /api/users
+[2025-08-05 04:41:09] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"::1","user_agent":"HTTPie"}
+[2025-08-05 04:41:16] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-05 04:41:16","ip":"::1"}
+[2025-08-05 04:41:16] [INFO] Route matched: /api/users
+[2025-08-05 04:41:16] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"::1","user_agent":"HTTPie"}
+[2025-08-05 04:42:51] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/me%20Authorization:%22Bearer%20aam1k4gna4viijmabsdv60sgu5%22","time":"2025-08-05 04:42:51","ip":"::1"}
+[2025-08-05 04:42:51] [ERROR] Route not found: [GET] /api/me%20Authorization:%22Bearer%20aam1k4gna4viijmabsdv60sgu5%22
+[2025-08-05 04:43:20] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/me","time":"2025-08-05 04:43:20","ip":"::1"}
+[2025-08-05 04:43:20] [INFO] Route matched: /api/me
+[2025-08-05 04:43:20] [INFO] Authorized access granted | Context: {"token":"aam1k4gna4viijmabsdv60sgu5","ip":"::1"}
+[2025-08-05 04:46:04] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/me","time":"2025-08-05 04:46:04","ip":"::1"}
+[2025-08-05 04:46:04] [INFO] Route matched: /api/me
+[2025-08-05 04:46:04] [INFO] Authorized access granted | Context: {"token":"aam1k4gna4viijmabsdv60sgu5","ip":"::1"}
+[2025-08-05 04:46:40] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/logout","time":"2025-08-05 04:46:40","ip":"::1"}
+[2025-08-05 04:46:40] [INFO] Route matched: /api/logout
+[2025-08-05 04:46:40] [INFO] Authorized access granted | Context: {"token":"aam1k4gna4viijmabsdv60sgu5","ip":"::1"}
+[2025-08-05 04:47:01] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/logout","time":"2025-08-05 04:47:01","ip":"::1"}
+[2025-08-05 04:47:01] [INFO] Route matched: /api/logout
+[2025-08-05 04:47:01] [INFO] Authorized access granted | Context: {"token":"aam1k4gna4viijmabsdv60sgu5","ip":"::1"}
+[2025-08-05 04:50:23] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/logout","time":"2025-08-05 04:50:23","ip":"::1"}
+[2025-08-05 04:50:23] [INFO] Route matched: /api/logout
+[2025-08-05 04:50:23] [INFO] Authorized access granted | Context: {"token":"aam1k4gna4viijmabsdv60sgu5","ip":"::1"}
+[2025-08-05 04:50:23] [INFO] User logged out: Session token aam1k4gna4viijmabsdv60sgu5
+[2025-08-05 05:14:30] [INFO] Incoming request | Context: {"method":"GET","uri":"\/ses_server\/public\/","time":"2025-08-05 05:14:30","ip":"::1"}
+[2025-08-05 05:14:30] [ERROR] Route not found: [GET] /ses_server/public
+[2025-08-05 05:14:46] [INFO] Incoming request | Context: {"method":"GET","uri":"\/ses_server\/public\/","time":"2025-08-05 05:14:46","ip":"::1"}
+[2025-08-05 05:14:46] [ERROR] Route not found: [GET] /ses_server/public
+[2025-08-05 05:22:16] [INFO] Incoming request | Context: {"method":"GET","uri":"\/ses_server\/public\/","time":"2025-08-05 05:22:16","ip":"::1"}
+[2025-08-05 05:22:16] [ERROR] Route not found: [GET] /ses_server/public
+[2025-08-05 05:27:42] [INFO] Incoming request | Context: {"method":"GET","uri":"\/","time":"2025-08-05 05:27:42","ip":"::1"}
+[2025-08-05 05:27:42] [INFO] Route matched: /
+[2025-08-05 05:28:13] [INFO] Incoming request | Context: {"method":"GET","uri":"\/","time":"2025-08-05 05:28:13","ip":"::1"}
+[2025-08-05 05:28:13] [INFO] Route matched: /
+[2025-08-05 05:28:49] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-05 05:28:49","ip":"::1"}
+[2025-08-05 05:28:49] [INFO] Route matched: /api/login
+[2025-08-05 05:28:49] [INFO] User logged in: dhanniel21@gmail.com
+[2025-08-07 02:24:29] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-07 02:24:29","ip":"::1"}
+[2025-08-07 02:24:29] [INFO] Route matched: /api/login
+[2025-08-07 02:24:29] [INFO] User logged in: dhanniel21@gmail.com
+[2025-08-07 02:24:39] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:24:39","ip":"::1"}
+[2025-08-07 02:24:39] [INFO] Route matched: /api/users
+[2025-08-07 02:24:39] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:24:39] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:24:39","ip":"::1"}
+[2025-08-07 02:24:39] [INFO] Route matched: /api/users
+[2025-08-07 02:24:39] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:38:27] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:38:27","ip":"::1"}
+[2025-08-07 02:38:27] [INFO] Route matched: /api/users
+[2025-08-07 02:38:27] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:38:27] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:38:27","ip":"::1"}
+[2025-08-07 02:38:27] [INFO] Route matched: /api/users
+[2025-08-07 02:38:27] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:42:16] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:42:16","ip":"::1"}
+[2025-08-07 02:42:16] [INFO] Route matched: /api/users
+[2025-08-07 02:42:16] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:42:16] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:42:16","ip":"::1"}
+[2025-08-07 02:42:16] [INFO] Route matched: /api/users
+[2025-08-07 02:42:16] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:42:56] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:42:56","ip":"::1"}
+[2025-08-07 02:42:56] [INFO] Route matched: /api/users
+[2025-08-07 02:42:56] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:42:56] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:42:56","ip":"::1"}
+[2025-08-07 02:42:56] [INFO] Route matched: /api/users
+[2025-08-07 02:42:56] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:43:36] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:43:36","ip":"::1"}
+[2025-08-07 02:43:36] [INFO] Route matched: /api/users
+[2025-08-07 02:43:36] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:43:36] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:43:36","ip":"::1"}
+[2025-08-07 02:43:36] [INFO] Route matched: /api/users
+[2025-08-07 02:43:36] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:45:43] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:45:43","ip":"::1"}
+[2025-08-07 02:45:43] [INFO] Route matched: /api/users
+[2025-08-07 02:45:43] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:45:43] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:45:43","ip":"::1"}
+[2025-08-07 02:45:43] [INFO] Route matched: /api/users
+[2025-08-07 02:45:43] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:46:10] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:46:10","ip":"::1"}
+[2025-08-07 02:46:10] [INFO] Route matched: /api/users
+[2025-08-07 02:46:10] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:46:10] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:46:10","ip":"::1"}
+[2025-08-07 02:46:10] [INFO] Route matched: /api/users
+[2025-08-07 02:46:10] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:46:17] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:46:17","ip":"::1"}
+[2025-08-07 02:46:17] [INFO] Route matched: /api/users
+[2025-08-07 02:46:17] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:46:17] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:46:17","ip":"::1"}
+[2025-08-07 02:46:17] [INFO] Route matched: /api/users
+[2025-08-07 02:46:17] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:46:24] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:46:24","ip":"::1"}
+[2025-08-07 02:46:24] [INFO] Route matched: /api/users
+[2025-08-07 02:46:24] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:46:24] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:46:24","ip":"::1"}
+[2025-08-07 02:46:24] [INFO] Route matched: /api/users
+[2025-08-07 02:46:24] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:46:30] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:46:30","ip":"::1"}
+[2025-08-07 02:46:30] [INFO] Route matched: /api/users
+[2025-08-07 02:46:30] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:46:30] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:46:30","ip":"::1"}
+[2025-08-07 02:46:30] [INFO] Route matched: /api/users
+[2025-08-07 02:46:30] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:46:38] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:46:38","ip":"::1"}
+[2025-08-07 02:46:38] [INFO] Route matched: /api/users
+[2025-08-07 02:46:38] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:46:38] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:46:38","ip":"::1"}
+[2025-08-07 02:46:38] [INFO] Route matched: /api/users
+[2025-08-07 02:46:38] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:46:45] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:46:45","ip":"::1"}
+[2025-08-07 02:46:45] [INFO] Route matched: /api/users
+[2025-08-07 02:46:45] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:46:45] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:46:45","ip":"::1"}
+[2025-08-07 02:46:45] [INFO] Route matched: /api/users
+[2025-08-07 02:46:45] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:46:57] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:46:57","ip":"::1"}
+[2025-08-07 02:46:57] [INFO] Route matched: /api/users
+[2025-08-07 02:46:57] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:46:57] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:46:57","ip":"::1"}
+[2025-08-07 02:46:57] [INFO] Route matched: /api/users
+[2025-08-07 02:46:57] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:47:05] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:47:05","ip":"::1"}
+[2025-08-07 02:47:05] [INFO] Route matched: /api/users
+[2025-08-07 02:47:05] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:47:05] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:47:05","ip":"::1"}
+[2025-08-07 02:47:05] [INFO] Route matched: /api/users
+[2025-08-07 02:47:05] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:47:25] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:47:25","ip":"::1"}
+[2025-08-07 02:47:25] [INFO] Route matched: /api/users
+[2025-08-07 02:47:25] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:47:25] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:47:25","ip":"::1"}
+[2025-08-07 02:47:25] [INFO] Route matched: /api/users
+[2025-08-07 02:47:25] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:47:31] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:47:31","ip":"::1"}
+[2025-08-07 02:47:31] [INFO] Route matched: /api/users
+[2025-08-07 02:47:31] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:47:31] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:47:31","ip":"::1"}
+[2025-08-07 02:47:31] [INFO] Route matched: /api/users
+[2025-08-07 02:47:31] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:47:37] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:47:37","ip":"::1"}
+[2025-08-07 02:47:37] [INFO] Route matched: /api/users
+[2025-08-07 02:47:37] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 02:47:37] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 02:47:37","ip":"::1"}
+[2025-08-07 02:47:37] [INFO] Route matched: /api/users
+[2025-08-07 02:47:37] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 03:02:52] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 03:02:52","ip":"::1"}
+[2025-08-07 03:02:52] [INFO] Route matched: /api/users
+[2025-08-07 03:02:52] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 03:02:52] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 03:02:52","ip":"::1"}
+[2025-08-07 03:02:52] [INFO] Route matched: /api/users
+[2025-08-07 03:02:52] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 03:04:58] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 03:04:58","ip":"::1"}
+[2025-08-07 03:04:58] [INFO] Route matched: /api/users
+[2025-08-07 03:04:58] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 03:04:58] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 03:04:58","ip":"::1"}
+[2025-08-07 03:04:58] [INFO] Route matched: /api/users
+[2025-08-07 03:04:58] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 03:10:43] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 03:10:43","ip":"::1"}
+[2025-08-07 03:10:43] [INFO] Route matched: /api/users
+[2025-08-07 03:10:43] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 03:10:43] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 03:10:43","ip":"::1"}
+[2025-08-07 03:10:43] [INFO] Route matched: /api/users
+[2025-08-07 03:10:43] [INFO] Authorized access granted | Context: {"token":"3kgf0fo7qeq8fdiv2kfdsee8r7","ip":"::1"}
+[2025-08-07 03:13:25] [INFO] ✅ Migrated: 001_create_user_table.php
+[2025-08-07 03:13:25] [INFO] ✅ Migrated: 002_create_sessions_table.php
+[2025-08-07 03:13:25] [INFO] ✅ Migrated: 003_create_visitor_table.php
+[2025-08-07 03:13:25] [INFO] ✅ Migrated: 004_create_faculty_table.php
+[2025-08-07 03:13:25] [INFO] ✅ Migrated: 005_create_department_table.php
+[2025-08-07 03:13:25] [INFO] ✅ Migrated: 006_create_appraisal_table.php
+[2025-08-07 03:13:25] [INFO] ✅ Migrated: 007_create_criteria_table.php
+[2025-08-07 03:13:25] [INFO] ✅ Migrated: 008_create_appraisals_table.php
+[2025-08-07 03:13:25] [INFO] Incoming request | Context: {"method":"GET","uri":"\/","time":"2025-08-07 03:13:25","ip":"::1"}
+[2025-08-07 03:13:25] [INFO] Route matched: /
+[2025-08-07 03:13:46] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/register","time":"2025-08-07 03:13:46","ip":"::1"}
+[2025-08-07 03:13:46] [INFO] Route matched: /api/register
+[2025-08-07 03:13:46] [INFO] User registered: dhanniel21@gmail.com
+[2025-08-07 03:14:19] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-07 03:14:19","ip":"::1"}
+[2025-08-07 03:14:19] [INFO] Route matched: /api/login
+[2025-08-07 03:14:19] [INFO] User logged in: dhanniel21@gmail.com
+[2025-08-07 03:14:55] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 03:14:55","ip":"::1"}
+[2025-08-07 03:14:55] [INFO] Route matched: /api/users
+[2025-08-07 03:14:55] [INFO] Authorized access granted | Context: {"token":"9dpmrjhhm67ahadsng5p4mjd4a","ip":"::1"}
+[2025-08-07 03:14:55] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 03:14:55","ip":"::1"}
+[2025-08-07 03:14:55] [INFO] Route matched: /api/users
+[2025-08-07 03:14:55] [INFO] Authorized access granted | Context: {"token":"9dpmrjhhm67ahadsng5p4mjd4a","ip":"::1"}
+[2025-08-07 03:15:35] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/users","time":"2025-08-07 03:15:35","ip":"::1"}
+[2025-08-07 03:15:35] [INFO] Route matched: /api/users
+[2025-08-07 03:15:35] [INFO] Authorized access granted | Context: {"token":"9dpmrjhhm67ahadsng5p4mjd4a","ip":"::1"}
+[2025-08-07 03:15:35] [INFO] User created successfully: "john.doe@example.com"
+[2025-08-07 03:15:52] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 03:15:52","ip":"::1"}
+[2025-08-07 03:15:52] [INFO] Route matched: /api/users
+[2025-08-07 03:15:52] [INFO] Authorized access granted | Context: {"token":"9dpmrjhhm67ahadsng5p4mjd4a","ip":"::1"}
+[2025-08-07 03:15:52] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 03:15:52","ip":"::1"}
+[2025-08-07 03:15:52] [INFO] Route matched: /api/users
+[2025-08-07 03:15:52] [INFO] Authorized access granted | Context: {"token":"9dpmrjhhm67ahadsng5p4mjd4a","ip":"::1"}
+[2025-08-07 03:16:56] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 03:16:56","ip":"::1"}
+[2025-08-07 03:16:56] [INFO] Route matched: /api/users
+[2025-08-07 03:16:56] [INFO] Authorized access granted | Context: {"token":"9dpmrjhhm67ahadsng5p4mjd4a","ip":"::1"}
+[2025-08-07 03:16:56] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 03:16:56","ip":"::1"}
+[2025-08-07 03:16:56] [INFO] Route matched: /api/users
+[2025-08-07 03:16:56] [INFO] Authorized access granted | Context: {"token":"9dpmrjhhm67ahadsng5p4mjd4a","ip":"::1"}
+[2025-08-07 03:17:08] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 03:17:08","ip":"::1"}
+[2025-08-07 03:17:08] [INFO] Route matched: /api/users
+[2025-08-07 03:17:08] [INFO] Authorized access granted | Context: {"token":"9dpmrjhhm67ahadsng5p4mjd4a","ip":"::1"}
+[2025-08-07 03:17:08] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 03:17:08","ip":"::1"}
+[2025-08-07 03:17:08] [INFO] Route matched: /api/users
+[2025-08-07 03:17:08] [INFO] Authorized access granted | Context: {"token":"9dpmrjhhm67ahadsng5p4mjd4a","ip":"::1"}
+[2025-08-07 03:17:39] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 03:17:39","ip":"::1"}
+[2025-08-07 03:17:39] [INFO] Route matched: /api/users
+[2025-08-07 03:17:39] [INFO] Authorized access granted | Context: {"token":"9dpmrjhhm67ahadsng5p4mjd4a","ip":"::1"}
+[2025-08-07 03:17:39] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 03:17:39","ip":"::1"}
+[2025-08-07 03:17:39] [INFO] Route matched: /api/users
+[2025-08-07 03:17:39] [INFO] Authorized access granted | Context: {"token":"9dpmrjhhm67ahadsng5p4mjd4a","ip":"::1"}
+[2025-08-07 03:18:50] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 03:18:50","ip":"::1"}
+[2025-08-07 03:18:50] [INFO] Route matched: /api/users
+[2025-08-07 03:18:50] [INFO] Authorized access granted | Context: {"token":"9dpmrjhhm67ahadsng5p4mjd4a","ip":"::1"}
+[2025-08-07 03:18:50] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 03:18:50","ip":"::1"}
+[2025-08-07 03:18:50] [INFO] Route matched: /api/users
+[2025-08-07 03:18:50] [INFO] Authorized access granted | Context: {"token":"9dpmrjhhm67ahadsng5p4mjd4a","ip":"::1"}
+[2025-08-07 03:23:32] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/users","time":"2025-08-07 03:23:32","ip":"::1"}
+[2025-08-07 03:23:32] [INFO] Route matched: /api/users
+[2025-08-07 03:23:32] [INFO] Authorized access granted | Context: {"token":"9dpmrjhhm67ahadsng5p4mjd4a","ip":"::1"}
+[2025-08-07 03:23:32] [INFO] User created successfully: "harry.potter@example.com"
+[2025-08-07 03:23:37] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 03:23:37","ip":"::1"}
+[2025-08-07 03:23:37] [INFO] Route matched: /api/users
+[2025-08-07 03:23:37] [INFO] Authorized access granted | Context: {"token":"9dpmrjhhm67ahadsng5p4mjd4a","ip":"::1"}
+[2025-08-07 03:23:37] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 03:23:37","ip":"::1"}
+[2025-08-07 03:23:37] [INFO] Route matched: /api/users
+[2025-08-07 03:23:37] [INFO] Authorized access granted | Context: {"token":"9dpmrjhhm67ahadsng5p4mjd4a","ip":"::1"}
+[2025-08-07 03:26:04] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 03:26:04","ip":"::1"}
+[2025-08-07 03:26:04] [INFO] Route matched: /api/users
+[2025-08-07 03:26:04] [INFO] Authorized access granted | Context: {"token":"9dpmrjhhm67ahadsng5p4mjd4a","ip":"::1"}
+[2025-08-07 03:26:04] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 03:26:04","ip":"::1"}
+[2025-08-07 03:26:04] [INFO] Route matched: /api/users
+[2025-08-07 03:26:04] [INFO] Authorized access granted | Context: {"token":"9dpmrjhhm67ahadsng5p4mjd4a","ip":"::1"}
+[2025-08-07 03:26:26] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 03:26:26","ip":"::1"}
+[2025-08-07 03:26:26] [INFO] Route matched: /api/users
+[2025-08-07 03:26:26] [INFO] Authorized access granted | Context: {"token":"9dpmrjhhm67ahadsng5p4mjd4a","ip":"::1"}
+[2025-08-07 03:26:27] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 03:26:27","ip":"::1"}
+[2025-08-07 03:26:27] [INFO] Route matched: /api/users
+[2025-08-07 03:26:27] [INFO] Authorized access granted | Context: {"token":"9dpmrjhhm67ahadsng5p4mjd4a","ip":"::1"}
+[2025-08-07 03:28:27] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 03:28:27","ip":"::1"}
+[2025-08-07 03:28:27] [INFO] Route matched: /api/users
+[2025-08-07 03:28:27] [INFO] Authorized access granted | Context: {"token":"9dpmrjhhm67ahadsng5p4mjd4a","ip":"::1"}
+[2025-08-07 03:28:28] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 03:28:28","ip":"::1"}
+[2025-08-07 03:28:28] [INFO] Route matched: /api/users
+[2025-08-07 03:28:28] [INFO] Authorized access granted | Context: {"token":"9dpmrjhhm67ahadsng5p4mjd4a","ip":"::1"}
+[2025-08-07 03:30:00] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/users","time":"2025-08-07 03:30:00","ip":"::1"}
+[2025-08-07 03:30:00] [INFO] Route matched: /api/users
+[2025-08-07 03:30:00] [INFO] Authorized access granted | Context: {"token":"9dpmrjhhm67ahadsng5p4mjd4a","ip":"::1"}
+[2025-08-07 03:30:00] [INFO] User created successfully: "vlad@example.com"
+[2025-08-07 03:33:06] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 03:33:06","ip":"::1"}
+[2025-08-07 03:33:06] [INFO] Route matched: /api/users
+[2025-08-07 03:33:06] [INFO] Authorized access granted | Context: {"token":"9dpmrjhhm67ahadsng5p4mjd4a","ip":"::1"}
+[2025-08-07 03:33:06] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 03:33:06","ip":"::1"}
+[2025-08-07 03:33:06] [INFO] Route matched: /api/users
+[2025-08-07 03:33:06] [INFO] Authorized access granted | Context: {"token":"9dpmrjhhm67ahadsng5p4mjd4a","ip":"::1"}
+[2025-08-07 03:33:50] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/users","time":"2025-08-07 03:33:50","ip":"::1"}
+[2025-08-07 03:33:50] [INFO] Route matched: /api/users
+[2025-08-07 03:33:50] [INFO] Authorized access granted | Context: {"token":"9dpmrjhhm67ahadsng5p4mjd4a","ip":"::1"}
+[2025-08-07 03:33:50] [INFO] User created successfully: "anne@example.com"
+[2025-08-07 03:33:58] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 03:33:58","ip":"::1"}
+[2025-08-07 03:33:58] [INFO] Route matched: /api/users
+[2025-08-07 03:33:58] [INFO] Authorized access granted | Context: {"token":"9dpmrjhhm67ahadsng5p4mjd4a","ip":"::1"}
+[2025-08-07 03:33:58] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-07 03:33:58","ip":"::1"}
+[2025-08-07 03:33:58] [INFO] Route matched: /api/users
+[2025-08-07 03:33:58] [INFO] Authorized access granted | Context: {"token":"9dpmrjhhm67ahadsng5p4mjd4a","ip":"::1"}
+[2025-08-08 04:37:45] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculties","time":"2025-08-08 04:37:45","ip":"::1"}
+[2025-08-08 04:37:45] [INFO] Route matched: /api/faculties
+[2025-08-08 04:37:45] [ERROR] Unauthorized access attempt | Context: {"token":"aam1k4gna4viijmabsdv60sgu5","ip":"::1","user_agent":"HTTPie"}
+[2025-08-08 04:37:54] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculties","time":"2025-08-08 04:37:54","ip":"::1"}
+[2025-08-08 04:37:54] [INFO] Route matched: /api/faculties
+[2025-08-08 04:37:54] [ERROR] Unauthorized access attempt | Context: {"token":"aam1k4gna4viijmabsdv60sgu5","ip":"::1","user_agent":"HTTPie"}
+[2025-08-08 04:38:33] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculties","time":"2025-08-08 04:38:33","ip":"::1"}
+[2025-08-08 04:38:33] [INFO] Route matched: /api/faculties
+[2025-08-08 04:38:33] [INFO] Authorized access granted | Context: {"token":"9dpmrjhhm67ahadsng5p4mjd4a","ip":"::1"}
+[2025-08-08 04:41:25] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/faculties","time":"2025-08-08 04:41:25","ip":"::1"}
+[2025-08-08 04:41:25] [INFO] Route matched: /api/faculties
+[2025-08-08 04:41:25] [INFO] Authorized access granted | Context: {"token":"9dpmrjhhm67ahadsng5p4mjd4a","ip":"::1"}
+[2025-08-08 04:41:25] [INFO] Faculty created successfully: science
+[2025-08-08 04:41:37] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculties","time":"2025-08-08 04:41:37","ip":"::1"}
+[2025-08-08 04:41:37] [INFO] Route matched: /api/faculties
+[2025-08-08 04:41:37] [INFO] Authorized access granted | Context: {"token":"9dpmrjhhm67ahadsng5p4mjd4a","ip":"::1"}
+[2025-08-08 04:48:14] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-08 04:48:14","ip":"::1"}
+[2025-08-08 04:48:14] [INFO] Route matched: /api/login
+[2025-08-08 04:48:14] [INFO] User logged in: dhanniel21@gmail.com
+[2025-08-08 04:48:15] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-08 04:48:15","ip":"::1"}
+[2025-08-08 04:48:15] [INFO] Route matched: /api/login
+[2025-08-08 04:48:15] [INFO] User logged in: dhanniel21@gmail.com
+[2025-08-08 04:48:57] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculties","time":"2025-08-08 04:48:57","ip":"::1"}
+[2025-08-08 04:48:57] [INFO] Route matched: /api/faculties
+[2025-08-08 04:48:57] [INFO] Authorized access granted | Context: {"token":"2a3apc8u576q8uj4l8d6ou6pmn","ip":"::1"}
+[2025-08-08 04:48:57] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculties","time":"2025-08-08 04:48:57","ip":"::1"}
+[2025-08-08 04:48:57] [INFO] Route matched: /api/faculties
+[2025-08-08 04:48:57] [INFO] Authorized access granted | Context: {"token":"2a3apc8u576q8uj4l8d6ou6pmn","ip":"::1"}
+[2025-08-08 04:59:49] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculties","time":"2025-08-08 04:59:49","ip":"::1"}
+[2025-08-08 04:59:49] [INFO] Route matched: /api/faculties
+[2025-08-08 04:59:49] [INFO] Authorized access granted | Context: {"token":"2a3apc8u576q8uj4l8d6ou6pmn","ip":"::1"}
+[2025-08-08 04:59:49] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculties","time":"2025-08-08 04:59:49","ip":"::1"}
+[2025-08-08 04:59:49] [INFO] Route matched: /api/faculties
+[2025-08-08 04:59:49] [INFO] Authorized access granted | Context: {"token":"2a3apc8u576q8uj4l8d6ou6pmn","ip":"::1"}
+[2025-08-08 05:02:40] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculties","time":"2025-08-08 05:02:40","ip":"::1"}
+[2025-08-08 05:02:40] [INFO] Route matched: /api/faculties
+[2025-08-08 05:02:40] [INFO] Authorized access granted | Context: {"token":"2a3apc8u576q8uj4l8d6ou6pmn","ip":"::1"}
+[2025-08-08 05:02:40] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculties","time":"2025-08-08 05:02:40","ip":"::1"}
+[2025-08-08 05:02:40] [INFO] Route matched: /api/faculties
+[2025-08-08 05:02:40] [INFO] Authorized access granted | Context: {"token":"2a3apc8u576q8uj4l8d6ou6pmn","ip":"::1"}
+[2025-08-08 05:08:15] [INFO] Incoming request | Context: {"method":"GET","uri":"\/","time":"2025-08-08 05:08:15","ip":"::1"}
+[2025-08-08 05:08:15] [INFO] Route matched: /
+[2025-08-08 05:10:45] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculties","time":"2025-08-08 05:10:45","ip":"::1"}
+[2025-08-08 05:10:45] [INFO] Route matched: /api/faculties
+[2025-08-08 05:10:45] [INFO] Authorized access granted | Context: {"token":"2a3apc8u576q8uj4l8d6ou6pmn","ip":"::1"}
+[2025-08-08 05:10:45] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculties","time":"2025-08-08 05:10:45","ip":"::1"}
+[2025-08-08 05:10:45] [INFO] Route matched: /api/faculties
+[2025-08-08 05:10:45] [INFO] Authorized access granted | Context: {"token":"2a3apc8u576q8uj4l8d6ou6pmn","ip":"::1"}
+[2025-08-08 05:13:13] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/faculties","time":"2025-08-08 05:13:13","ip":"::1"}
+[2025-08-08 05:13:13] [INFO] Route matched: /api/faculties
+[2025-08-08 05:13:13] [INFO] Authorized access granted | Context: {"token":"2a3apc8u576q8uj4l8d6ou6pmn","ip":"::1"}
+[2025-08-08 05:13:13] [INFO] Faculty created successfully: Faculty of Sciences
+[2025-08-08 05:13:27] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculties","time":"2025-08-08 05:13:27","ip":"::1"}
+[2025-08-08 05:13:27] [INFO] Route matched: /api/faculties
+[2025-08-08 05:13:27] [INFO] Authorized access granted | Context: {"token":"2a3apc8u576q8uj4l8d6ou6pmn","ip":"::1"}
+[2025-08-08 05:13:27] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculties","time":"2025-08-08 05:13:27","ip":"::1"}
+[2025-08-08 05:13:27] [INFO] Route matched: /api/faculties
+[2025-08-08 05:13:27] [INFO] Authorized access granted | Context: {"token":"2a3apc8u576q8uj4l8d6ou6pmn","ip":"::1"}
+[2025-08-08 05:16:25] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/faculties","time":"2025-08-08 05:16:25","ip":"::1"}
+[2025-08-08 05:16:25] [INFO] Route matched: /api/faculties
+[2025-08-08 05:16:25] [INFO] Authorized access granted | Context: {"token":"2a3apc8u576q8uj4l8d6ou6pmn","ip":"::1"}
+[2025-08-08 05:16:25] [INFO] Faculty created successfully: Faculty of Engineering
+[2025-08-08 05:24:51] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculties","time":"2025-08-08 05:24:51","ip":"::1"}
+[2025-08-08 05:24:51] [INFO] Route matched: /api/faculties
+[2025-08-08 05:24:51] [INFO] Authorized access granted | Context: {"token":"2a3apc8u576q8uj4l8d6ou6pmn","ip":"::1"}
+[2025-08-08 05:24:51] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculties","time":"2025-08-08 05:24:51","ip":"::1"}
+[2025-08-08 05:24:51] [INFO] Route matched: /api/faculties
+[2025-08-08 05:24:51] [INFO] Authorized access granted | Context: {"token":"2a3apc8u576q8uj4l8d6ou6pmn","ip":"::1"}
+[2025-08-08 05:25:25] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/faculties","time":"2025-08-08 05:25:25","ip":"::1"}
+[2025-08-08 05:25:25] [INFO] Route matched: /api/faculties
+[2025-08-08 05:25:25] [INFO] Authorized access granted | Context: {"token":"2a3apc8u576q8uj4l8d6ou6pmn","ip":"::1"}
+[2025-08-08 05:25:26] [INFO] Faculty created successfully: Faculty of Engineering
+[2025-08-08 05:26:45] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculties","time":"2025-08-08 05:26:45","ip":"::1"}
+[2025-08-08 05:26:45] [INFO] Route matched: /api/faculties
+[2025-08-08 05:26:45] [INFO] Authorized access granted | Context: {"token":"2a3apc8u576q8uj4l8d6ou6pmn","ip":"::1"}
+[2025-08-08 05:26:45] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculties","time":"2025-08-08 05:26:45","ip":"::1"}
+[2025-08-08 05:26:45] [INFO] Route matched: /api/faculties
+[2025-08-08 05:26:45] [INFO] Authorized access granted | Context: {"token":"2a3apc8u576q8uj4l8d6ou6pmn","ip":"::1"}
+[2025-08-08 05:44:51] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/department","time":"2025-08-08 05:44:51","ip":"::1"}
+[2025-08-08 05:44:51] [INFO] Route matched: /api/department
+[2025-08-08 05:44:51] [INFO] Authorized access granted | Context: {"token":"9dpmrjhhm67ahadsng5p4mjd4a","ip":"::1"}
+[2025-08-08 10:22:18] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculties","time":"2025-08-08 10:22:18","ip":"::1"}
+[2025-08-08 10:22:18] [INFO] Route matched: /api/faculties
+[2025-08-08 10:22:18] [INFO] Authorized access granted | Context: {"token":"2a3apc8u576q8uj4l8d6ou6pmn","ip":"::1"}
+[2025-08-08 10:22:18] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculties","time":"2025-08-08 10:22:18","ip":"::1"}
+[2025-08-08 10:22:18] [INFO] Route matched: /api/faculties
+[2025-08-08 10:22:18] [INFO] Authorized access granted | Context: {"token":"2a3apc8u576q8uj4l8d6ou6pmn","ip":"::1"}
+[2025-08-08 10:37:33] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-08 10:37:33","ip":"::1"}
+[2025-08-08 10:37:33] [INFO] Route matched: /api/users
+[2025-08-08 10:37:33] [INFO] Authorized access granted | Context: {"token":"2a3apc8u576q8uj4l8d6ou6pmn","ip":"::1"}
+[2025-08-08 10:37:33] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-08 10:37:33","ip":"::1"}
+[2025-08-08 10:37:33] [INFO] Route matched: /api/users
+[2025-08-08 10:37:33] [INFO] Authorized access granted | Context: {"token":"2a3apc8u576q8uj4l8d6ou6pmn","ip":"::1"}
+[2025-08-11 11:01:12] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/visitor","time":"2025-08-11 11:01:12","ip":"::1"}
+[2025-08-11 11:01:12] [INFO] Route matched: /api/visitor
+[2025-08-11 11:01:16] [INFO] Visitor logged in: de.2024/pt/0600
+[2025-08-18 02:52:13] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-18 02:52:13","ip":"::1"}
+[2025-08-18 02:52:13] [INFO] Route matched: /api/login
+[2025-08-18 02:52:13] [INFO] User logged in: dhanniel21@gmail.com
+[2025-08-18 02:52:25] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-18 02:52:25","ip":"::1"}
+[2025-08-18 02:52:25] [INFO] Route matched: /api/users
+[2025-08-18 02:52:25] [INFO] Authorized access granted | Context: {"token":"7an7579ickr05end1v8bdiadfq","ip":"::1"}
+[2025-08-18 02:52:25] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-18 02:52:25","ip":"::1"}
+[2025-08-18 02:52:25] [INFO] Route matched: /api/users
+[2025-08-18 02:52:25] [INFO] Authorized access granted | Context: {"token":"7an7579ickr05end1v8bdiadfq","ip":"::1"}
+[2025-08-18 02:53:26] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-18 02:53:26","ip":"::1"}
+[2025-08-18 02:53:26] [INFO] Route matched: /api/stream/users
+[2025-08-18 02:53:26] [INFO] Authorized access granted | Context: {"token":"7an7579ickr05end1v8bdiadfq","ip":"::1"}
+[2025-08-18 03:28:35] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/me","time":"2025-08-18 03:28:35","ip":"::1"}
+[2025-08-18 03:28:35] [INFO] Route matched: /api/me
+[2025-08-18 03:28:35] [INFO] Authorized access granted | Context: {"token":"7an7579ickr05end1v8bdiadfq","ip":"::1"}
+[2025-08-18 03:28:48] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/user","time":"2025-08-18 03:28:48","ip":"::1"}
+[2025-08-18 03:28:48] [ERROR] Route not found: [GET] /api/user
+[2025-08-18 03:28:52] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-18 03:28:52","ip":"::1"}
+[2025-08-18 03:28:52] [INFO] Route matched: /api/users
+[2025-08-18 03:28:52] [INFO] Authorized access granted | Context: {"token":"7an7579ickr05end1v8bdiadfq","ip":"::1"}
+[2025-08-18 03:29:03] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-18 03:29:03","ip":"::1"}
+[2025-08-18 03:29:03] [INFO] Route matched: /api/stream/users
+[2025-08-18 03:29:03] [INFO] Authorized access granted | Context: {"token":"7an7579ickr05end1v8bdiadfq","ip":"::1"}
+[2025-08-18 03:34:38] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-18 03:34:38","ip":"::1"}
+[2025-08-18 03:34:38] [INFO] Route matched: /api/stream/users
+[2025-08-18 03:34:38] [INFO] Authorized access granted | Context: {"token":"7an7579ickr05end1v8bdiadfq","ip":"::1"}
+[2025-08-18 03:38:56] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-18 03:38:56","ip":"::1"}
+[2025-08-18 03:38:56] [INFO] Route matched: /api/stream/users
+[2025-08-18 03:38:56] [INFO] Authorized access granted | Context: {"token":"7an7579ickr05end1v8bdiadfq","ip":"::1"}
+[2025-08-18 03:41:31] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-18 03:41:31","ip":"::1"}
+[2025-08-18 03:41:31] [INFO] Route matched: /api/stream/users
+[2025-08-18 03:41:31] [INFO] Authorized access granted | Context: {"token":"7an7579ickr05end1v8bdiadfq","ip":"::1"}
+[2025-08-18 03:43:53] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-18 03:43:53","ip":"::1"}
+[2025-08-18 03:43:53] [INFO] Route matched: /api/stream/users
+[2025-08-18 03:43:53] [INFO] Authorized access granted | Context: {"token":"7an7579ickr05end1v8bdiadfq","ip":"::1"}
+[2025-08-18 03:45:13] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-18 03:45:13","ip":"::1"}
+[2025-08-18 03:45:13] [INFO] Route matched: /api/stream/users
+[2025-08-18 03:45:13] [INFO] Authorized access granted | Context: {"token":"7an7579ickr05end1v8bdiadfq","ip":"::1"}
+[2025-08-18 03:49:30] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-18 03:49:30","ip":"::1"}
+[2025-08-18 03:49:30] [INFO] Route matched: /api/stream/users
+[2025-08-18 03:49:30] [INFO] Authorized access granted | Context: {"token":"7an7579ickr05end1v8bdiadfq","ip":"::1"}
+[2025-08-18 03:53:05] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-18 03:53:05","ip":"::1"}
+[2025-08-18 03:53:05] [INFO] Route matched: /api/stream/users
+[2025-08-18 03:53:05] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"::1","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/139.0.0.0 Safari\/537.36"}
+[2025-08-18 03:53:34] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-18 03:53:34","ip":"::1"}
+[2025-08-18 03:53:34] [INFO] Route matched: /api/stream/users
+[2025-08-18 03:53:58] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-18 03:53:58","ip":"::1"}
+[2025-08-18 03:53:58] [INFO] Route matched: /api/stream/users
+[2025-08-18 03:55:23] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-18 03:55:23","ip":"::1"}
+[2025-08-18 03:55:23] [INFO] Route matched: /api/stream/users
+[2025-08-18 03:55:45] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-18 03:55:45","ip":"::1"}
+[2025-08-18 03:55:45] [INFO] Route matched: /api/stream/users
+[2025-08-18 03:56:16] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-18 03:56:16","ip":"::1"}
+[2025-08-18 03:56:16] [INFO] Route matched: /api/stream/users
+[2025-08-18 03:59:39] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-18 03:59:39","ip":"::1"}
+[2025-08-18 03:59:39] [INFO] Route matched: /api/users
+[2025-08-18 03:59:39] [INFO] Authorized access granted | Context: {"token":"7an7579ickr05end1v8bdiadfq","ip":"::1"}
+[2025-08-18 03:59:39] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-18 03:59:39","ip":"::1"}
+[2025-08-18 03:59:39] [INFO] Route matched: /api/users
+[2025-08-18 03:59:39] [INFO] Authorized access granted | Context: {"token":"7an7579ickr05end1v8bdiadfq","ip":"::1"}
+[2025-08-18 03:59:42] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-18 03:59:42","ip":"::1"}
+[2025-08-18 03:59:42] [INFO] Route matched: /api/stream/users
+[2025-08-18 04:00:13] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-18 04:00:13","ip":"::1"}
+[2025-08-18 04:00:13] [INFO] Route matched: /api/users
+[2025-08-18 04:00:13] [INFO] Authorized access granted | Context: {"token":"7an7579ickr05end1v8bdiadfq","ip":"::1"}
+[2025-08-18 04:00:13] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-18 04:00:13","ip":"::1"}
+[2025-08-18 04:00:13] [INFO] Route matched: /api/users
+[2025-08-18 04:00:13] [INFO] Authorized access granted | Context: {"token":"7an7579ickr05end1v8bdiadfq","ip":"::1"}
+[2025-08-18 04:00:24] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-18 04:00:24","ip":"::1"}
+[2025-08-18 04:00:24] [INFO] Route matched: /api/stream/users
+[2025-08-18 04:05:40] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-18 04:05:40","ip":"::1"}
+[2025-08-18 04:05:41] [INFO] Route matched: /api/stream/users
+[2025-08-18 04:05:46] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-18 04:05:46","ip":"::1"}
+[2025-08-18 04:05:46] [INFO] Route matched: /api/stream/users
+[2025-08-18 04:10:38] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-18 04:10:38","ip":"::1"}
+[2025-08-18 04:10:38] [INFO] Route matched: /api/stream/users
+[2025-08-18 04:12:38] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-18 04:12:38","ip":"::1"}
+[2025-08-18 04:12:38] [INFO] Route matched: /api/stream/users
+[2025-08-18 04:12:38] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-18 04:12:38","ip":"::1"}
+[2025-08-18 04:12:38] [INFO] Route matched: /api/stream/users
+[2025-08-18 04:13:23] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-18 04:13:23","ip":"::1"}
+[2025-08-18 04:13:23] [INFO] Route matched: /api/users
+[2025-08-18 04:13:23] [INFO] Authorized access granted | Context: {"token":"7an7579ickr05end1v8bdiadfq","ip":"::1"}
+[2025-08-18 04:13:23] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-18 04:13:23","ip":"::1"}
+[2025-08-18 04:13:23] [INFO] Route matched: /api/users
+[2025-08-18 04:13:23] [INFO] Authorized access granted | Context: {"token":"7an7579ickr05end1v8bdiadfq","ip":"::1"}
+[2025-08-18 04:13:25] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/api\/users\/stream","time":"2025-08-18 04:13:25","ip":"::1"}
+[2025-08-18 04:13:25] [ERROR] Route not found: [GET] /api/api/users/stream
+[2025-08-18 04:13:58] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-18 04:13:58","ip":"::1"}
+[2025-08-18 04:13:58] [INFO] Route matched: /api/users
+[2025-08-18 04:13:58] [INFO] Authorized access granted | Context: {"token":"7an7579ickr05end1v8bdiadfq","ip":"::1"}
+[2025-08-18 04:13:59] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-18 04:13:59","ip":"::1"}
+[2025-08-18 04:13:59] [INFO] Route matched: /api/users
+[2025-08-18 04:13:59] [INFO] Authorized access granted | Context: {"token":"7an7579ickr05end1v8bdiadfq","ip":"::1"}
+[2025-08-18 04:14:04] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/api\/users\/stream","time":"2025-08-18 04:14:04","ip":"::1"}
+[2025-08-18 04:14:04] [ERROR] Route not found: [GET] /api/api/users/stream
+[2025-08-18 04:14:24] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-18 04:14:24","ip":"::1"}
+[2025-08-18 04:14:24] [INFO] Route matched: /api/users
+[2025-08-18 04:14:24] [INFO] Authorized access granted | Context: {"token":"7an7579ickr05end1v8bdiadfq","ip":"::1"}
+[2025-08-18 04:14:24] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-18 04:14:24","ip":"::1"}
+[2025-08-18 04:14:24] [INFO] Route matched: /api/users
+[2025-08-18 04:14:24] [INFO] Authorized access granted | Context: {"token":"7an7579ickr05end1v8bdiadfq","ip":"::1"}
+[2025-08-18 04:14:28] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/api\/users\/stream","time":"2025-08-18 04:14:28","ip":"::1"}
+[2025-08-18 04:14:28] [ERROR] Route not found: [GET] /api/api/users/stream
+[2025-08-18 04:14:52] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-18 04:14:52","ip":"::1"}
+[2025-08-18 04:14:52] [INFO] Route matched: /api/users
+[2025-08-18 04:14:52] [INFO] Authorized access granted | Context: {"token":"7an7579ickr05end1v8bdiadfq","ip":"::1"}
+[2025-08-18 04:14:52] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-18 04:14:52","ip":"::1"}
+[2025-08-18 04:14:52] [INFO] Route matched: /api/users
+[2025-08-18 04:14:52] [INFO] Authorized access granted | Context: {"token":"7an7579ickr05end1v8bdiadfq","ip":"::1"}
+[2025-08-18 04:14:52] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users\/stream","time":"2025-08-18 04:14:52","ip":"::1"}
+[2025-08-18 04:14:52] [ERROR] Route not found: [GET] /api/users/stream
+[2025-08-18 04:15:17] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-18 04:15:17","ip":"::1"}
+[2025-08-18 04:15:17] [INFO] Route matched: /api/users
+[2025-08-18 04:15:17] [INFO] Authorized access granted | Context: {"token":"7an7579ickr05end1v8bdiadfq","ip":"::1"}
+[2025-08-18 04:15:18] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-18 04:15:18","ip":"::1"}
+[2025-08-18 04:15:18] [INFO] Route matched: /api/users
+[2025-08-18 04:15:18] [INFO] Authorized access granted | Context: {"token":"7an7579ickr05end1v8bdiadfq","ip":"::1"}
+[2025-08-18 04:15:19] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-18 04:15:19","ip":"::1"}
+[2025-08-18 04:15:19] [INFO] Route matched: /api/stream/users
+[2025-08-18 04:15:30] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-18 04:15:30","ip":"::1"}
+[2025-08-18 04:15:30] [INFO] Route matched: /api/stream/users
+[2025-08-18 04:17:23] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-18 04:17:23","ip":"::1"}
+[2025-08-18 04:17:23] [INFO] Route matched: /api/stream/users
+[2025-08-18 04:27:46] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-18 04:27:46","ip":"::1"}
+[2025-08-18 04:27:46] [INFO] Route matched: /api/stream/users
+[2025-08-19 03:03:15] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-19 03:03:15","ip":"::1"}
+[2025-08-19 03:03:15] [INFO] Route matched: /api/stream/users
+[2025-08-19 09:49:50] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-19 09:49:50","ip":"::1"}
+[2025-08-19 09:49:50] [INFO] Route matched: /api/stream/users
+[2025-08-19 10:39:01] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api","time":"2025-08-19 10:39:01","ip":"::1"}
+[2025-08-19 10:39:01] [ERROR] Route not found: [GET] /api
+[2025-08-19 10:39:53] [INFO] Incoming request | Context: {"method":"GET","uri":"\/","time":"2025-08-19 10:39:53","ip":"::1"}
+[2025-08-19 10:39:53] [INFO] Route matched: /
+[2025-08-19 10:46:45] [INFO] Incoming request | Context: {"method":"GET","uri":"\/","time":"2025-08-19 10:46:45","ip":"::1"}
+[2025-08-19 10:46:45] [INFO] Route matched: /
+[2025-08-19 10:47:05] [INFO] Incoming request | Context: {"method":"GET","uri":"\/ses_server\/public","time":"2025-08-19 10:47:05","ip":"::1"}
+[2025-08-19 10:47:05] [ERROR] Route not found: [GET] /ses_server/public
+[2025-08-19 10:47:31] [INFO] Incoming request | Context: {"method":"GET","uri":"\/","time":"2025-08-19 10:47:31","ip":"::1"}
+[2025-08-19 10:47:31] [INFO] Route matched: /
+[2025-08-19 11:04:31] [INFO] Incoming request | Context: {"method":"GET","uri":"\/","time":"2025-08-19 11:04:31","ip":"::1"}
+[2025-08-19 11:04:31] [ERROR] Route not found: [GET] /
+[2025-08-19 11:05:11] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api","time":"2025-08-19 11:05:11","ip":"::1"}
+[2025-08-19 11:05:11] [INFO] Route matched: /api
+[2025-08-19 11:10:35] [INFO] Incoming request | Context: {"method":"GET","uri":"\/ses_server\/public","time":"2025-08-19 11:10:35","ip":"::1"}
+[2025-08-19 11:10:35] [ERROR] Route not found: [GET] /ses_server/public
+[2025-08-19 11:15:05] [INFO] Incoming request | Context: {"method":"GET","uri":"\/ses_server\/public","time":"2025-08-19 11:15:05","ip":"::1"}
+[2025-08-19 11:15:05] [ERROR] Route not found: [GET] /ses_server/public
+[2025-08-19 11:17:11] [INFO] Incoming request | Context: {"method":"GET","uri":"\/","time":"2025-08-19 11:17:11","ip":"::1"}
+[2025-08-19 11:17:11] [INFO] Route matched: /
+[2025-08-20 14:17:35] [INFO] Incoming request | Context: {"method":"GET","uri":"\/ses_server\/public\/api\/stream\/users","time":"2025-08-20 14:17:35","ip":"::1"}
+[2025-08-20 14:17:35] [ERROR] Route not found: [GET] /ses_server/public/api/stream/users
+[2025-08-20 16:00:40] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-20 16:00:40","ip":"::1"}
+[2025-08-20 16:00:40] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-20 16:00:40","ip":"::1"}
+[2025-08-20 16:00:40] [INFO] Route matched: /api/login
+[2025-08-20 16:00:40] [INFO] Route matched: /api/login
+[2025-08-20 16:00:40] [INFO] User logged in: dhanniel21@gmail.com
+[2025-08-20 16:00:40] [INFO] User logged in: dhanniel21@gmail.com
+[2025-08-20 16:00:41] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-20 16:00:41","ip":"::1"}
+[2025-08-20 16:00:41] [INFO] Route matched: /api/login
+[2025-08-20 16:00:41] [INFO] User logged in: dhanniel21@gmail.com
+[2025-08-20 16:01:06] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-20 16:01:06","ip":"::1"}
+[2025-08-20 16:01:06] [INFO] Route matched: /api/stream/users
+[2025-08-20 16:03:42] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-20 16:03:42","ip":"::1"}
+[2025-08-20 16:03:42] [INFO] Route matched: /api/login
+[2025-08-20 16:03:42] [INFO] User logged in: dhanniel21@gmail.com
+[2025-08-20 16:03:49] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-20 16:03:49","ip":"::1"}
+[2025-08-20 16:03:49] [INFO] Route matched: /api/stream/users
+[2025-08-20 20:19:53] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-20 20:19:53","ip":"::1"}
+[2025-08-20 20:19:53] [INFO] Route matched: /api/login
+[2025-08-20 20:19:54] [INFO] User logged in: dhanniel21@gmail.com
+[2025-08-20 20:21:20] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-20 20:21:20","ip":"::1"}
+[2025-08-20 20:21:20] [INFO] Route matched: /api/login
+[2025-08-20 20:21:20] [INFO] User logged in: dhanniel21@gmail.com
+[2025-08-20 20:21:37] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-20 20:21:37","ip":"::1"}
+[2025-08-20 20:21:37] [INFO] Route matched: /api/login
+[2025-08-20 20:21:37] [INFO] User logged in: dhanniel21@gmail.com
+[2025-08-20 20:21:38] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-20 20:21:38","ip":"::1"}
+[2025-08-20 20:21:38] [INFO] Route matched: /api/login
+[2025-08-20 20:21:38] [INFO] User logged in: dhanniel21@gmail.com
+[2025-08-20 20:21:40] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-20 20:21:40","ip":"::1"}
+[2025-08-20 20:21:40] [INFO] Route matched: /api/login
+[2025-08-20 20:21:40] [INFO] User logged in: dhanniel21@gmail.com
+[2025-08-20 20:21:42] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-20 20:21:42","ip":"::1"}
+[2025-08-20 20:21:42] [INFO] Route matched: /api/login
+[2025-08-20 20:21:43] [INFO] User logged in: dhanniel21@gmail.com
+[2025-08-20 20:24:07] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-20 20:24:07","ip":"::1"}
+[2025-08-20 20:24:07] [INFO] Route matched: /api/login
+[2025-08-20 20:24:07] [INFO] User logged in: dhanniel21@gmail.com
+[2025-08-20 20:25:48] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-20 20:25:48","ip":"::1"}
+[2025-08-20 20:25:48] [INFO] Route matched: /api/login
+[2025-08-20 20:25:48] [INFO] User logged in: dhanniel21@gmail.com
+[2025-08-20 18:36:42] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/login","time":"2025-08-20 18:36:42","ip":"102.90.82.218"}
+[2025-08-20 18:36:42] [ERROR] Route not found: [GET] /api/login
+[2025-08-20 18:40:29] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/login","time":"2025-08-20 18:40:29","ip":"102.90.82.218"}
+[2025-08-20 18:40:29] [ERROR] Route not found: [GET] /api/login
+[2025-08-20 18:47:26] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/login","time":"2025-08-20 18:47:26","ip":"102.90.82.218"}
+[2025-08-20 18:47:26] [ERROR] Route not found: [GET] /api/login
+[2025-08-20 18:51:26] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/login","time":"2025-08-20 18:51:26","ip":"102.90.82.218"}
+[2025-08-20 18:51:26] [ERROR] Route not found for URI: /api/login [GET]
+[2025-08-20 18:52:54] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/login","time":"2025-08-20 18:52:54","ip":"102.90.82.218"}
+[2025-08-20 18:52:54] [ERROR] Route not found for URL: https://ses.rsu.edu.ng/ses_server/public/api/login [GET]
+[2025-08-20 18:52:59] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-20 18:52:59","ip":"102.90.82.218"}
+[2025-08-20 18:52:59] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-08-20 18:52:59] [INFO] User logged in: dhanniel21@gmail.com
+[2025-08-20 18:53:17] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-20 18:53:17","ip":"102.90.82.218"}
+[2025-08-20 18:53:17] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-08-20 18:54:00] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-20 18:54:00","ip":"102.90.82.218"}
+[2025-08-20 18:54:00] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-08-20 18:54:53] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-20 18:54:53","ip":"102.90.82.218"}
+[2025-08-20 18:54:53] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-08-20 18:56:16] [INFO] ✅ Migrated: 001_create_user_table.php
+[2025-08-20 18:56:16] [INFO] ✅ Migrated: 002_create_sessions_table.php
+[2025-08-20 18:56:16] [INFO] ✅ Migrated: 003_create_visitor_table.php
+[2025-08-20 18:56:16] [INFO] ✅ Migrated: 004_create_faculty_table.php
+[2025-08-20 18:56:16] [INFO] ✅ Migrated: 005_create_department_table.php
+[2025-08-20 18:56:16] [INFO] ✅ Migrated: 006_create_appraisal_table.php
+[2025-08-20 18:56:17] [INFO] ✅ Migrated: 007_create_criteria_table.php
+[2025-08-20 18:56:17] [INFO] ✅ Migrated: 008_create_appraisals_table.php
+[2025-08-20 18:56:17] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api","time":"2025-08-20 18:56:17","ip":"102.90.82.218"}
+[2025-08-20 18:56:17] [ERROR] Route not found for URL: https://ses.rsu.edu.ng/ses_server/public/api/ [GET]
+[2025-08-20 18:56:29] [INFO] Incoming request | Context: {"method":"GET","uri":"\/","time":"2025-08-20 18:56:29","ip":"102.90.82.218"}
+[2025-08-20 18:56:29] [INFO] Route matched: / (URL: https://ses.rsu.edu.ng/ses_server/public/)
+[2025-08-20 18:57:06] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/register","time":"2025-08-20 18:57:06","ip":"102.90.82.218"}
+[2025-08-20 18:57:06] [INFO] Route matched: /api/register (URL: https://ses.rsu.edu.ng/ses_server/public/api/register)
+[2025-08-20 18:57:06] [INFO] User registered: dhanniel21@gmail.com
+[2025-08-20 18:57:52] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-20 18:57:52","ip":"102.90.82.218"}
+[2025-08-20 18:57:52] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-08-20 18:57:52] [INFO] User logged in: dhanniel21@gmail.com
+[2025-08-20 18:58:50] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-20 18:58:50","ip":"102.90.82.218"}
+[2025-08-20 18:58:50] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-08-20 18:58:58] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-20 18:58:58","ip":"102.90.82.218"}
+[2025-08-20 18:58:58] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-08-20 19:05:23] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-20 19:05:23","ip":"102.90.82.218"}
+[2025-08-20 19:05:23] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-08-21 01:26:51] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-21 01:26:51","ip":"102.90.103.8"}
+[2025-08-21 01:26:51] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-08-22 03:47:20] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-22 03:47:20","ip":"102.90.100.28"}
+[2025-08-22 03:47:20] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-08-22 03:50:17] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-22 03:50:17","ip":"102.90.100.28"}
+[2025-08-22 03:50:17] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-08-22 03:50:17] [WARNING] Failed login for email: dhanniel21@gmail.com
+[2025-08-22 03:50:36] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-22 03:50:36","ip":"102.90.100.28"}
+[2025-08-22 03:50:36] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-08-22 03:52:03] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-22 03:52:03","ip":"102.90.100.28"}
+[2025-08-22 03:52:03] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-08-22 03:54:22] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-22 03:54:22","ip":"102.90.100.28"}
+[2025-08-22 03:54:22] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-08-22 03:54:23] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-22 03:54:23","ip":"102.90.100.28"}
+[2025-08-22 03:54:23] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-08-22 03:56:01] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-22 03:56:01","ip":"102.90.100.28"}
+[2025-08-22 03:56:01] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-08-22 04:04:21] [INFO] ✅ Migrated: 001_create_user_table.php
+[2025-08-22 04:04:21] [INFO] ✅ Migrated: 002_create_sessions_table.php
+[2025-08-22 04:04:21] [INFO] ✅ Migrated: 003_create_visitor_table.php
+[2025-08-22 04:04:21] [INFO] ✅ Migrated: 004_create_faculty_table.php
+[2025-08-22 04:04:21] [INFO] ✅ Migrated: 005_create_department_table.php
+[2025-08-22 04:04:21] [INFO] ✅ Migrated: 006_create_appraisal_table.php
+[2025-08-22 04:04:21] [INFO] ✅ Migrated: 007_create_criteria_table.php
+[2025-08-22 04:04:21] [INFO] ✅ Migrated: 008_create_appraisals_table.php
+[2025-08-22 04:04:21] [INFO] Incoming request | Context: {"method":"GET","uri":"\/","time":"2025-08-22 04:04:21","ip":"102.90.100.28"}
+[2025-08-22 04:04:21] [INFO] Route matched: / (URL: https://ses.rsu.edu.ng/ses_server/public/)
+[2025-08-22 04:07:11] [INFO] ✅ Migrated: 001_create_user_table.php
+[2025-08-22 04:07:11] [INFO] ✅ Migrated: 002_create_sessions_table.php
+[2025-08-22 04:07:11] [INFO] ✅ Migrated: 003_create_visitor_table.php
+[2025-08-22 04:07:11] [INFO] ✅ Migrated: 004_create_faculty_table.php
+[2025-08-22 04:07:11] [INFO] ✅ Migrated: 005_create_department_table.php
+[2025-08-22 04:07:11] [INFO] ✅ Migrated: 006_create_appraisal_table.php
+[2025-08-22 04:07:11] [INFO] ✅ Migrated: 007_create_criteria_table.php
+[2025-08-22 04:07:11] [INFO] ✅ Migrated: 008_create_appraisals_table.php
+[2025-08-22 04:07:11] [INFO] Incoming request | Context: {"method":"GET","uri":"\/","time":"2025-08-22 04:07:11","ip":"102.90.100.28"}
+[2025-08-22 04:07:11] [INFO] Route matched: / (URL: https://ses.rsu.edu.ng/ses_server/public/)
+[2025-08-22 04:11:20] [INFO] ✅ Migrated: 001_create_user_table.php
+[2025-08-22 04:11:20] [INFO] ✅ Migrated: 002_create_sessions_table.php
+[2025-08-22 04:11:20] [INFO] ✅ Migrated: 003_create_visitor_table.php
+[2025-08-22 04:11:20] [INFO] ✅ Migrated: 004_create_faculty_table.php
+[2025-08-22 04:11:20] [INFO] ✅ Migrated: 005_create_department_table.php
+[2025-08-22 04:11:20] [INFO] ✅ Migrated: 006_create_appraisal_table.php
+[2025-08-22 04:11:20] [INFO] ✅ Migrated: 007_create_criteria_table.php
+[2025-08-22 04:11:20] [INFO] ✅ Migrated: 008_create_appraisals_table.php
+[2025-08-22 04:11:20] [INFO] Incoming request | Context: {"method":"GET","uri":"\/","time":"2025-08-22 04:11:20","ip":"102.90.100.28"}
+[2025-08-22 04:11:20] [INFO] Route matched: / (URL: https://ses.rsu.edu.ng/ses_server/public/)
+[2025-08-22 04:11:50] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/register","time":"2025-08-22 04:11:50","ip":"102.90.100.28"}
+[2025-08-22 04:11:50] [INFO] Route matched: /api/register (URL: https://ses.rsu.edu.ng/ses_server/public/api/register)
+[2025-08-22 04:11:50] [INFO] User registered: dhanniel21@gmail.com
+[2025-08-22 04:12:06] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-22 04:12:06","ip":"102.90.100.28"}
+[2025-08-22 04:12:06] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-08-22 04:12:06] [INFO] User logged in: dhanniel21@gmail.com
+[2025-08-22 04:13:22] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-22 04:13:22","ip":"102.90.100.28"}
+[2025-08-22 04:13:22] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-08-22 04:13:22] [INFO] User logged in: dhanniel21@gmail.com
+[2025-08-22 04:26:13] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-22 04:26:13","ip":"102.90.100.28"}
+[2025-08-22 04:26:13] [INFO] Route matched: /api/users (URL: https://ses.rsu.edu.ng/ses_server/public/api/users)
+[2025-08-22 04:26:13] [INFO] Authorized access granted | Context: {"token":"0fhhot14tfdikou8caj6reh71g","ip":"102.90.100.28"}
+[2025-08-22 04:26:13] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-22 04:26:13","ip":"102.90.100.28"}
+[2025-08-22 04:26:13] [INFO] Route matched: /api/users (URL: https://ses.rsu.edu.ng/ses_server/public/api/users)
+[2025-08-22 04:26:13] [INFO] Authorized access granted | Context: {"token":"0fhhot14tfdikou8caj6reh71g","ip":"102.90.100.28"}
+[2025-08-22 04:26:29] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-22 04:26:29","ip":"102.90.100.28"}
+[2025-08-22 04:26:29] [INFO] Route matched: /api/stream/users (URL: https://ses.rsu.edu.ng/ses_server/public/api/stream/users?token=0fhhot14tfdikou8caj6reh71g)
+[2025-08-22 04:26:47] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-22 04:26:47","ip":"102.90.100.28"}
+[2025-08-22 04:26:47] [INFO] Route matched: /api/stream/users (URL: https://ses.rsu.edu.ng/ses_server/public/api/stream/users?token=lr8172inso93tn5g3puatlvlq1)
+[2025-08-22 04:29:01] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/register","time":"2025-08-22 04:29:01","ip":"102.90.100.28"}
+[2025-08-22 04:29:01] [INFO] Route matched: /api/register (URL: https://ses.rsu.edu.ng/ses_server/public/api/register)
+[2025-08-22 04:29:01] [INFO] User registered: lecturer@example.com
+[2025-08-22 04:29:12] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-22 04:29:12","ip":"102.90.100.28"}
+[2025-08-22 04:29:12] [INFO] Route matched: /api/stream/users (URL: https://ses.rsu.edu.ng/ses_server/public/api/stream/users?token=lr8172inso93tn5g3puatlvlq1)
+[2025-08-22 04:32:06] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-22 04:32:06","ip":"102.90.100.28"}
+[2025-08-22 04:32:06] [INFO] Route matched: /api/stream/users (URL: https://ses.rsu.edu.ng/ses_server/public/api/stream/users?token=lr8172inso93tn5g3puatlvlq1)
+[2025-08-22 04:32:16] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/register","time":"2025-08-22 04:32:16","ip":"102.90.100.28"}
+[2025-08-22 04:32:16] [INFO] Route matched: /api/register (URL: https://ses.rsu.edu.ng/ses_server/public/api/register)
+[2025-08-22 04:32:37] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/stream\/users","time":"2025-08-22 04:32:37","ip":"102.90.100.28"}
+[2025-08-22 04:32:37] [INFO] Route matched: /api/stream/users (URL: https://ses.rsu.edu.ng/ses_server/public/api/stream/users?token=lr8172inso93tn5g3puatlvlq1)
+[2025-08-22 04:33:47] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-08-22 04:33:47","ip":"102.90.100.28"}
+[2025-08-22 04:33:47] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-08-22 04:33:47] [INFO] User logged in: dhanniel21@gmail.com
+[2025-08-22 04:34:12] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-22 04:34:12","ip":"102.90.100.28"}
+[2025-08-22 04:34:12] [INFO] Route matched: /api/users (URL: https://ses.rsu.edu.ng/ses_server/public/api/users)
+[2025-08-22 04:34:12] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"102.90.100.28","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/139.0.0.0 Safari\/537.36"}
+[2025-08-22 04:34:12] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-22 04:34:12","ip":"102.90.100.28"}
+[2025-08-22 04:34:12] [INFO] Route matched: /api/users (URL: https://ses.rsu.edu.ng/ses_server/public/api/users)
+[2025-08-22 04:34:12] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"102.90.100.28","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/139.0.0.0 Safari\/537.36"}
+[2025-08-22 07:51:13] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-22 07:51:13","ip":"98.97.79.130"}
+[2025-08-22 07:51:13] [INFO] Route matched: /api/users (URL: https://ses.rsu.edu.ng/ses_server/public/api/users)
+[2025-08-22 07:51:13] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"98.97.79.130","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/139.0.0.0 Safari\/537.36"}
+[2025-08-22 07:51:14] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-22 07:51:14","ip":"98.97.79.130"}
+[2025-08-22 07:51:14] [INFO] Route matched: /api/users (URL: https://ses.rsu.edu.ng/ses_server/public/api/users)
+[2025-08-22 07:51:14] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"98.97.79.130","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/139.0.0.0 Safari\/537.36"}
+[2025-08-22 08:38:13] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-22 08:38:13","ip":"197.211.53.83"}
+[2025-08-22 08:38:13] [INFO] Route matched: /api/users (URL: https://ses.rsu.edu.ng/ses_server/public/api/users)
+[2025-08-22 08:38:13] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"197.211.53.83","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/139.0.0.0 Safari\/537.36"}
+[2025-08-22 08:38:13] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-22 08:38:13","ip":"197.211.53.83"}
+[2025-08-22 08:38:13] [INFO] Route matched: /api/users (URL: https://ses.rsu.edu.ng/ses_server/public/api/users)
+[2025-08-22 08:38:13] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"197.211.53.83","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/139.0.0.0 Safari\/537.36"}
+[2025-08-22 08:40:26] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-22 08:40:26","ip":"197.211.53.83"}
+[2025-08-22 08:40:26] [INFO] Route matched: /api/users (URL: https://ses.rsu.edu.ng/ses_server/public/api/users)
+[2025-08-22 08:40:26] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"197.211.53.83","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/139.0.0.0 Safari\/537.36"}
+[2025-08-22 08:40:28] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-08-22 08:40:28","ip":"197.211.53.83"}
+[2025-08-22 08:40:28] [INFO] Route matched: /api/users (URL: https://ses.rsu.edu.ng/ses_server/public/api/users)
+[2025-08-22 08:40:28] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"197.211.53.83","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/139.0.0.0 Safari\/537.36"}
+[2025-09-01 10:15:18] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-09-01 10:15:18","ip":"98.97.79.56"}
+[2025-09-01 10:15:18] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-09-01 10:15:18] [WARNING] Failed login for email: dhanniel21@gmail.com
+[2025-09-01 10:17:15] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-09-01 10:17:15","ip":"98.97.79.56"}
+[2025-09-01 10:17:15] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-09-01 10:17:16] [INFO] User logged in: dhanniel21@gmail.com
+[2025-09-01 10:17:25] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-09-01 10:17:25","ip":"98.97.79.56"}
+[2025-09-01 10:17:25] [INFO] Route matched: /api/users (URL: https://ses.rsu.edu.ng/ses_server/public/api/users)
+[2025-09-01 10:17:25] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"98.97.79.56","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/139.0.0.0 Safari\/537.36"}
+[2025-09-01 10:17:26] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-09-01 10:17:26","ip":"98.97.79.56"}
+[2025-09-01 10:17:26] [INFO] Route matched: /api/users (URL: https://ses.rsu.edu.ng/ses_server/public/api/users)
+[2025-09-01 10:17:26] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"98.97.79.56","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/139.0.0.0 Safari\/537.36"}
+[2025-09-01 10:17:36] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculties","time":"2025-09-01 10:17:36","ip":"98.97.79.56"}
+[2025-09-01 10:17:36] [INFO] Route matched: /api/faculties (URL: https://ses.rsu.edu.ng/ses_server/public/api/faculties)
+[2025-09-01 10:17:36] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"98.97.79.56","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/139.0.0.0 Safari\/537.36"}
+[2025-09-01 10:17:36] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculties","time":"2025-09-01 10:17:36","ip":"98.97.79.56"}
+[2025-09-01 10:17:36] [INFO] Route matched: /api/faculties (URL: https://ses.rsu.edu.ng/ses_server/public/api/faculties)
+[2025-09-01 10:17:36] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"98.97.79.56","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/139.0.0.0 Safari\/537.36"}
+[2025-09-01 10:17:47] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculties","time":"2025-09-01 10:17:47","ip":"98.97.79.56"}
+[2025-09-01 10:17:47] [INFO] Route matched: /api/faculties (URL: https://ses.rsu.edu.ng/ses_server/public/api/faculties)
+[2025-09-01 10:17:47] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"98.97.79.56","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/139.0.0.0 Safari\/537.36"}
+[2025-09-01 10:17:47] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculties","time":"2025-09-01 10:17:47","ip":"98.97.79.56"}
+[2025-09-01 10:17:47] [INFO] Route matched: /api/faculties (URL: https://ses.rsu.edu.ng/ses_server/public/api/faculties)
+[2025-09-01 10:17:47] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"98.97.79.56","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/139.0.0.0 Safari\/537.36"}
+[2025-09-01 10:18:00] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-09-01 10:18:00","ip":"98.97.79.56"}
+[2025-09-01 10:18:00] [INFO] Route matched: /api/users (URL: https://ses.rsu.edu.ng/ses_server/public/api/users)
+[2025-09-01 10:18:00] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"98.97.79.56","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/139.0.0.0 Safari\/537.36"}
+[2025-09-01 10:18:00] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-09-01 10:18:00","ip":"98.97.79.56"}
+[2025-09-01 10:18:00] [INFO] Route matched: /api/users (URL: https://ses.rsu.edu.ng/ses_server/public/api/users)
+[2025-09-01 10:18:00] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"98.97.79.56","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/139.0.0.0 Safari\/537.36"}
+[2025-09-01 10:18:08] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-09-01 10:18:08","ip":"98.97.79.56"}
+[2025-09-01 10:18:08] [INFO] Route matched: /api/users (URL: https://ses.rsu.edu.ng/ses_server/public/api/users)
+[2025-09-01 10:18:08] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"98.97.79.56","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/139.0.0.0 Safari\/537.36"}
+[2025-09-01 10:18:08] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-09-01 10:18:08","ip":"98.97.79.56"}
+[2025-09-01 10:18:08] [INFO] Route matched: /api/users (URL: https://ses.rsu.edu.ng/ses_server/public/api/users)
+[2025-09-01 10:18:08] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"98.97.79.56","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/139.0.0.0 Safari\/537.36"}
+[2025-09-01 10:19:43] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-09-01 10:19:43","ip":"98.97.79.56"}
+[2025-09-01 10:19:43] [INFO] Route matched: /api/users (URL: https://ses.rsu.edu.ng/ses_server/public/api/users)
+[2025-09-01 10:19:43] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"98.97.79.56","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/139.0.0.0 Safari\/537.36"}
+[2025-09-01 10:19:44] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-09-01 10:19:44","ip":"98.97.79.56"}
+[2025-09-01 10:19:44] [INFO] Route matched: /api/users (URL: https://ses.rsu.edu.ng/ses_server/public/api/users)
+[2025-09-01 10:19:44] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"98.97.79.56","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/139.0.0.0 Safari\/537.36"}
+[2025-09-01 10:20:07] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculties","time":"2025-09-01 10:20:07","ip":"98.97.79.56"}
+[2025-09-01 10:20:07] [INFO] Route matched: /api/faculties (URL: https://ses.rsu.edu.ng/ses_server/public/api/faculties)
+[2025-09-01 10:20:07] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"98.97.79.56","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/139.0.0.0 Safari\/537.36"}
+[2025-09-01 10:20:08] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculties","time":"2025-09-01 10:20:08","ip":"98.97.79.56"}
+[2025-09-01 10:20:08] [INFO] Route matched: /api/faculties (URL: https://ses.rsu.edu.ng/ses_server/public/api/faculties)
+[2025-09-01 10:20:08] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"98.97.79.56","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/139.0.0.0 Safari\/537.36"}
+[2025-09-01 10:40:12] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/users","time":"2025-09-01 10:40:12","ip":"98.97.79.56"}
+[2025-09-01 10:40:12] [INFO] Route matched: /api/users (URL: https://ses.rsu.edu.ng/ses_server/public/api/users)
+[2025-09-01 10:40:12] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"98.97.79.56","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/139.0.0.0 Safari\/537.36"}
+[2025-09-01 19:34:05] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api","time":"2025-09-01 19:34:05","ip":"34.96.46.9"}
+[2025-09-01 19:34:05] [ERROR] Route not found for URL: https://ses.rsu.edu.ng/ses_server/public/api [GET]
+[2025-09-02 10:36:06] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/appraisal","time":"2025-09-02 10:36:06","ip":"102.90.118.76"}
+[2025-09-02 10:36:06] [ERROR] Route not found for URL: https://ses.rsu.edu.ng/ses_server/public/api/appraisal [GET]
+[2025-09-02 10:36:06] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/appraisal","time":"2025-09-02 10:36:06","ip":"102.90.118.76"}
+[2025-09-02 10:36:06] [ERROR] Route not found for URL: https://ses.rsu.edu.ng/ses_server/public/api/appraisal [GET]
+[2025-09-02 10:36:52] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-09-02 10:36:52","ip":"102.90.118.76"}
+[2025-09-02 10:36:52] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-09-02 10:36:52] [INFO] User logged in: dhanniel21@gmail.com
+[2025-09-02 10:36:58] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/appraisal","time":"2025-09-02 10:36:58","ip":"102.90.118.76"}
+[2025-09-02 10:36:58] [ERROR] Route not found for URL: https://ses.rsu.edu.ng/ses_server/public/api/appraisal [GET]
+[2025-09-02 10:36:59] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/appraisal","time":"2025-09-02 10:36:59","ip":"102.90.118.76"}
+[2025-09-02 10:36:59] [ERROR] Route not found for URL: https://ses.rsu.edu.ng/ses_server/public/api/appraisal [GET]
+[2025-09-02 10:37:14] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculties","time":"2025-09-02 10:37:14","ip":"102.90.118.76"}
+[2025-09-02 10:37:14] [INFO] Route matched: /api/faculties (URL: https://ses.rsu.edu.ng/ses_server/public/api/faculties)
+[2025-09-02 10:37:14] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"102.90.118.76","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/139.0.0.0 Safari\/537.36"}
+[2025-09-02 10:37:15] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculties","time":"2025-09-02 10:37:15","ip":"102.90.118.76"}
+[2025-09-02 10:37:15] [INFO] Route matched: /api/faculties (URL: https://ses.rsu.edu.ng/ses_server/public/api/faculties)
+[2025-09-02 10:37:15] [ERROR] Unauthorized access attempt | Context: {"token":null,"ip":"102.90.118.76","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/139.0.0.0 Safari\/537.36"}
+[2025-09-02 10:37:15] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/appraisal","time":"2025-09-02 10:37:15","ip":"102.90.118.76"}
+[2025-09-02 10:37:15] [ERROR] Route not found for URL: https://ses.rsu.edu.ng/ses_server/public/api/appraisal [GET]
+[2025-09-02 10:37:15] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/appraisal","time":"2025-09-02 10:37:15","ip":"102.90.118.76"}
+[2025-09-02 10:37:15] [ERROR] Route not found for URL: https://ses.rsu.edu.ng/ses_server/public/api/appraisal [GET]
+[2025-09-03 17:29:07] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/visitor","time":"2025-09-03 17:29:07","ip":"129.205.120.142"}
+[2025-09-03 17:29:07] [INFO] Route matched: /api/visitor (URL: https://ses.rsu.edu.ng/ses_server/public/api/visitor)
+[2025-09-03 17:29:09] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/visitor","time":"2025-09-03 17:29:09","ip":"129.205.120.142"}
+[2025-09-03 17:29:09] [INFO] Route matched: /api/visitor (URL: https://ses.rsu.edu.ng/ses_server/public/api/visitor)
+[2025-09-03 17:29:11] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/visitor","time":"2025-09-03 17:29:11","ip":"129.205.120.142"}
+[2025-09-03 17:29:11] [INFO] Route matched: /api/visitor (URL: https://ses.rsu.edu.ng/ses_server/public/api/visitor)
+[2025-09-03 17:30:09] [ERROR] cURL Error: Operation timed out after 60001 milliseconds with 0 bytes received
+[2025-09-03 17:30:11] [ERROR] cURL Error: Operation timed out after 60002 milliseconds with 0 bytes received
+[2025-09-06 12:17:31] [INFO] Incoming request | Context: {"method":"GET","uri":"\/","time":"2025-09-06 12:17:31","ip":"102.89.32.169"}
+[2025-09-06 12:17:31] [INFO] Route matched: / (URL: https://ses.rsu.edu.ng/ses_server/public/)
+[2025-09-06 12:17:59] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/visitor","time":"2025-09-06 12:17:59","ip":"102.89.32.169"}
+[2025-09-06 12:17:59] [INFO] Route matched: /api/visitor (URL: https://ses.rsu.edu.ng/ses_server/public/api/visitor)
+[2025-09-06 12:18:07] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/visitor","time":"2025-09-06 12:18:07","ip":"102.89.32.169"}
+[2025-09-06 12:18:07] [INFO] Route matched: /api/visitor (URL: https://ses.rsu.edu.ng/ses_server/public/api/visitor)
+[2025-09-06 12:18:10] [INFO] Visitor logged in: De.2024/pt/0600
+[2025-09-06 12:18:11] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/appraisal","time":"2025-09-06 12:18:11","ip":"102.89.32.169"}
+[2025-09-06 12:18:11] [ERROR] Route not found for URL: https://ses.rsu.edu.ng/ses_server/public/api/appraisal [GET]
+[2025-09-06 12:18:12] [INFO] Visitor logged in: De.2024/pt/0600
+[2025-09-06 12:18:22] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/appraisal","time":"2025-09-06 12:18:22","ip":"102.89.32.169"}
+[2025-09-06 12:18:22] [ERROR] Route not found for URL: https://ses.rsu.edu.ng/ses_server/public/api/appraisal [GET]
+[2025-09-06 12:18:43] [INFO] Incoming request | Context: {"method":"GET","uri":"\/","time":"2025-09-06 12:18:43","ip":"102.89.32.169"}
+[2025-09-06 12:18:43] [INFO] Route matched: / (URL: https://ses.rsu.edu.ng/ses_server/public/)
+[2025-09-06 12:18:44] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/visitor","time":"2025-09-06 12:18:44","ip":"102.89.32.169"}
+[2025-09-06 12:18:44] [INFO] Route matched: /api/visitor (URL: https://ses.rsu.edu.ng/ses_server/public/api/visitor)
+[2025-09-06 12:18:56] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-09-06 12:18:56","ip":"102.89.32.169"}
+[2025-09-06 12:18:56] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-09-06 12:18:56] [INFO] User logged in: Dhanniel21@gmail.com
+[2025-09-06 12:19:17] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-09-06 12:19:17","ip":"102.89.32.169"}
+[2025-09-06 12:19:17] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-09-06 12:19:17] [WARNING] Failed login for email: Dhanniel21@gmail.com
+[2025-09-06 12:19:26] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-09-06 12:19:26","ip":"102.89.32.169"}
+[2025-09-06 12:19:26] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-09-06 12:19:26] [INFO] User logged in: Dhanniel21@gmail.com
+[2025-09-06 12:24:51] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/register","time":"2025-09-06 12:24:51","ip":"102.89.32.169"}
+[2025-09-06 12:24:51] [INFO] Route matched: /api/register (URL: https://ses.rsu.edu.ng/ses_server/public/api/register)
+[2025-09-06 12:25:27] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-09-06 12:25:27","ip":"102.89.32.169"}
+[2025-09-06 12:25:27] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-09-06 12:25:27] [WARNING] Failed login for email: danniel21@gmail.com
+[2025-09-06 12:25:33] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-09-06 12:25:33","ip":"102.89.32.169"}
+[2025-09-06 12:25:33] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-09-06 12:25:33] [WARNING] Failed login for email: danniel21@gmail.com
+[2025-09-06 12:25:49] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-09-06 12:25:49","ip":"102.89.32.169"}
+[2025-09-06 12:25:49] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-09-06 12:25:49] [WARNING] Failed login for email: danniel21@gmail.com
+[2025-09-06 12:25:50] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-09-06 12:25:50","ip":"102.89.32.169"}
+[2025-09-06 12:25:50] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-09-06 12:25:50] [WARNING] Failed login for email: danniel21@gmail.com
+[2025-09-06 12:25:54] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-09-06 12:25:54","ip":"102.89.32.169"}
+[2025-09-06 12:25:54] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-09-06 12:25:54] [WARNING] Failed login for email: danniel21@gmail.com
+[2025-09-06 12:26:46] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/register","time":"2025-09-06 12:26:46","ip":"102.89.32.169"}
+[2025-09-06 12:26:46] [INFO] Route matched: /api/register (URL: https://ses.rsu.edu.ng/ses_server/public/api/register)
+[2025-09-06 12:26:46] [INFO] User registered: ses@example.com
+[2025-09-06 12:27:05] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-09-06 12:27:05","ip":"102.89.32.169"}
+[2025-09-06 12:27:05] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-09-06 12:27:05] [INFO] User logged in: Ses@example.com
+[2025-09-07 08:00:56] [INFO] Incoming request | Context: {"method":"GET","uri":"\/","time":"2025-09-07 08:00:56","ip":"102.90.97.88"}
+[2025-09-07 08:00:56] [INFO] Route matched: / (URL: https://ses.rsu.edu.ng/ses_server/public/)
+[2025-09-07 08:01:14] [INFO] Incoming request | Context: {"method":"GET","uri":"\/","time":"2025-09-07 08:01:14","ip":"102.90.97.88"}
+[2025-09-07 08:01:14] [INFO] Route matched: / (URL: https://ses.rsu.edu.ng/ses_server/public/)
+[2025-09-07 08:02:05] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/register","time":"2025-09-07 08:02:05","ip":"102.90.97.88"}
+[2025-09-07 08:02:05] [INFO] Route matched: /api/register (URL: https://ses.rsu.edu.ng/ses_server/public/api/register)
+[2025-09-07 08:02:06] [INFO] User registered: donald.ene@ust.edu.ng
+[2025-09-07 08:02:17] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-09-07 08:02:17","ip":"102.90.97.88"}
+[2025-09-07 08:02:17] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-09-07 08:02:17] [INFO] User logged in: donald.ene@ust.edu.ng
+[2025-09-07 08:02:29] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-09-07 08:02:29","ip":"102.90.97.88"}
+[2025-09-07 08:02:29] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-09-07 08:02:29] [INFO] User logged in: donald.ene@ust.edu.ng
+[2025-09-08 11:36:41] [INFO] Incoming request | Context: {"method":"GET","uri":"\/","time":"2025-09-08 11:36:41","ip":"135.129.124.202"}
+[2025-09-08 11:36:41] [INFO] Route matched: / (URL: https://ses.rsu.edu.ng/ses_server/public/)
+[2025-09-08 11:37:10] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-09-08 11:37:10","ip":"135.129.124.202"}
+[2025-09-08 11:37:10] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-09-08 11:37:10] [INFO] User logged in: dhanniel21@gmail.com
+[2025-09-08 11:40:27] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-09-08 11:40:27","ip":"135.129.124.202"}
+[2025-09-08 11:40:27] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-09-08 11:40:27] [INFO] User logged in: dhanniel21@gmail.com
+[2025-09-08 11:43:02] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-09-08 11:43:02","ip":"135.129.124.202"}
+[2025-09-08 11:43:02] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-09-08 11:43:02] [INFO] User logged in: dhanniel21@gmail.com
+[2025-09-08 11:43:25] [INFO] Incoming request | Context: {"method":"GET","uri":"\/faculties","time":"2025-09-08 11:43:25","ip":"135.129.124.202"}
+[2025-09-08 11:43:25] [ERROR] Route not found for URL: https://ses.rsu.edu.ng/ses_server/public/faculties [GET]
+[2025-09-08 11:43:50] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/appraisal","time":"2025-09-08 11:43:50","ip":"135.129.124.202"}
+[2025-09-08 11:43:50] [ERROR] Route not found for URL: https://ses.rsu.edu.ng/ses_server/public/api/appraisal [GET]
+[2025-09-08 11:43:52] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/appraisal","time":"2025-09-08 11:43:52","ip":"135.129.124.202"}
+[2025-09-08 11:43:52] [ERROR] Route not found for URL: https://ses.rsu.edu.ng/ses_server/public/api/appraisal [GET]
+[2025-09-08 12:11:29] [INFO] Incoming request | Context: {"method":"GET","uri":"\/faculties","time":"2025-09-08 12:11:29","ip":"135.129.124.202"}
+[2025-09-08 12:11:29] [ERROR] Route not found for URL: https://ses.rsu.edu.ng/ses_server/public/faculties [GET]
+[2025-09-08 12:14:44] [INFO] Incoming request | Context: {"method":"GET","uri":"\/","time":"2025-09-08 12:14:44","ip":"135.129.124.202"}
+[2025-09-08 12:14:44] [INFO] Route matched: / (URL: https://ses.rsu.edu.ng/ses_server/public/)
+[2025-09-08 12:14:44] [INFO] Incoming request | Context: {"method":"GET","uri":"\/","time":"2025-09-08 12:14:44","ip":"135.129.124.202"}
+[2025-09-08 12:14:44] [INFO] Route matched: / (URL: https://ses.rsu.edu.ng/ses_server/public/)
+[2025-09-08 12:14:54] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-09-08 12:14:54","ip":"135.129.124.202"}
+[2025-09-08 12:14:54] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-09-08 12:14:54] [INFO] User logged in: dhanniel21@gmail.com
+[2025-09-08 12:15:01] [INFO] Incoming request | Context: {"method":"GET","uri":"\/faculties","time":"2025-09-08 12:15:01","ip":"135.129.124.202"}
+[2025-09-08 12:15:01] [ERROR] Route not found for URL: https://ses.rsu.edu.ng/ses_server/public/faculties [GET]
+[2025-09-08 12:15:02] [INFO] Incoming request | Context: {"method":"GET","uri":"\/faculties","time":"2025-09-08 12:15:02","ip":"135.129.124.202"}
+[2025-09-08 12:15:02] [ERROR] Route not found for URL: https://ses.rsu.edu.ng/ses_server/public/faculties [GET]
+[2025-09-08 12:16:50] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculty","time":"2025-09-08 12:16:50","ip":"135.129.124.202"}
+[2025-09-08 12:16:50] [ERROR] Route not found for URL: https://ses.rsu.edu.ng/ses_server/public/api/faculty [GET]
+[2025-09-08 12:16:51] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculty","time":"2025-09-08 12:16:51","ip":"135.129.124.202"}
+[2025-09-08 12:16:51] [ERROR] Route not found for URL: https://ses.rsu.edu.ng/ses_server/public/api/faculty [GET]
+[2025-09-08 12:22:22] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculty","time":"2025-09-08 12:22:22","ip":"135.129.124.202"}
+[2025-09-08 12:22:22] [ERROR] Route not found for URL: https://ses.rsu.edu.ng/ses_server/public/api/faculty [GET]
+[2025-09-08 12:22:22] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculty","time":"2025-09-08 12:22:22","ip":"135.129.124.202"}
+[2025-09-08 12:22:22] [ERROR] Route not found for URL: https://ses.rsu.edu.ng/ses_server/public/api/faculty [GET]
+[2025-09-08 12:22:32] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculty","time":"2025-09-08 12:22:32","ip":"135.129.124.202"}
+[2025-09-08 12:22:32] [ERROR] Route not found for URL: https://ses.rsu.edu.ng/ses_server/public/api/faculty [GET]
+[2025-09-08 12:22:32] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/faculty","time":"2025-09-08 12:22:32","ip":"135.129.124.202"}
+[2025-09-08 12:22:32] [ERROR] Route not found for URL: https://ses.rsu.edu.ng/ses_server/public/api/faculty [GET]
+[2025-09-08 14:03:11] [INFO] Incoming request | Context: {"method":"GET","uri":"\/","time":"2025-09-08 14:03:11","ip":"129.205.120.142"}
+[2025-09-08 14:03:11] [INFO] Route matched: / (URL: https://ses.rsu.edu.ng/ses_server/public/)
+[2025-09-08 14:03:18] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-09-08 14:03:18","ip":"129.205.120.142"}
+[2025-09-08 14:03:18] [INFO] Route matched: /api/login (URL: https://ses.rsu.edu.ng/ses_server/public/api/login)
+[2025-09-08 14:03:18] [INFO] User logged in: donald.ene@ust.edu.ng
+[2025-09-08 14:03:39] [INFO] Incoming request | Context: {"method":"GET","uri":"\/stream\/users","time":"2025-09-08 14:03:39","ip":"129.205.120.142"}
+[2025-09-08 14:03:39] [ERROR] Route not found for URL: https://ses.rsu.edu.ng/ses_server/public/stream/users?token=k0srvv2o89etnp5gj8tats6ebl [GET]
+[2025-09-08 14:03:43] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/users","time":"2025-09-08 14:03:43","ip":"129.205.120.142"}
+[2025-09-08 14:03:43] [INFO] Route matched: /api/users (URL: https://ses.rsu.edu.ng/ses_server/public/api/users)
+[2025-09-08 14:03:43] [INFO] Authorized access granted | Context: {"token":"k0srvv2o89etnp5gj8tats6ebl","ip":"129.205.120.142"}
+[2025-09-08 14:03:57] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/appraisal","time":"2025-09-08 14:03:57","ip":"129.205.120.142"}
+[2025-09-08 14:03:57] [ERROR] Route not found for URL: https://ses.rsu.edu.ng/ses_server/public/api/appraisal [GET]
+[2025-09-08 14:04:00] [INFO] Incoming request | Context: {"method":"GET","uri":"\/faculties","time":"2025-09-08 14:04:00","ip":"129.205.120.142"}
+[2025-09-08 14:04:00] [ERROR] Route not found for URL: https://ses.rsu.edu.ng/ses_server/public/faculties [GET]
+[2025-09-08 14:04:23] [INFO] Incoming request | Context: {"method":"GET","uri":"\/stream\/users","time":"2025-09-08 14:04:23","ip":"129.205.120.142"}
+[2025-09-08 14:04:23] [ERROR] Route not found for URL: https://ses.rsu.edu.ng/ses_server/public/stream/users?token=k0srvv2o89etnp5gj8tats6ebl [GET]
+[2025-09-08 14:04:31] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/logout","time":"2025-09-08 14:04:31","ip":"129.205.120.142"}
+[2025-09-08 14:04:31] [INFO] Route matched: /api/logout (URL: https://ses.rsu.edu.ng/ses_server/public/api/logout)
+[2025-09-08 14:04:31] [INFO] Authorized access granted | Context: {"token":"k0srvv2o89etnp5gj8tats6ebl","ip":"129.205.120.142"}
+[2025-09-08 14:04:31] [INFO] User logged out: Session token k0srvv2o89etnp5gj8tats6ebl
+[2025-09-11 12:01:30] [INFO] Incoming request | Context: {"method":"GET","uri":"\/","time":"2025-09-11 12:01:30","ip":"40.77.177.89"}
+[2025-09-11 12:01:30] [INFO] Route matched: / (URL: https://ses.rsu.edu.ng/ses_server/public/)
+[2025-09-16 14:49:23] [INFO] Incoming request | Context: {"method":"GET","uri":"\/","time":"2025-09-16 14:49:23","ip":"66.249.68.4"}
+[2025-09-16 14:49:23] [INFO] Route matched: / (URL: https://ses.rsu.edu.ng/ses_server/public/)
+[2025-09-22 14:42:19] [INFO] Incoming request | Context: {"method":"GET","uri":"\/","time":"2025-09-22 14:42:19","ip":"52.0.216.190"}
+[2025-09-22 14:42:19] [INFO] Route matched: / (URL: https://ses.rsu.edu.ng/ses_server/public/)
+[2025-09-22 14:45:30] [INFO] Incoming request | Context: {"method":"GET","uri":"\/","time":"2025-09-22 14:45:30","ip":"52.55.161.32"}
+[2025-09-22 14:45:30] [INFO] Route matched: / (URL: https://ses.rsu.edu.ng/ses_server/public/)
+[2025-09-24 15:51:29] [INFO] ✅ Migrated: 001_create_user_table.php
+[2025-09-24 15:51:29] [INFO] ✅ Migrated: 002_create_sessions_table.php
+[2025-09-24 15:51:29] [INFO] ✅ Migrated: 003_create_visitor_table.php
+[2025-09-24 15:51:29] [INFO] ✅ Migrated: 004_create_faculty_table.php
+[2025-09-24 15:51:29] [INFO] ✅ Migrated: 005_create_department_table.php
+[2025-09-24 15:51:29] [INFO] ✅ Migrated: 006_create_appraisal_table.php
+[2025-09-24 15:51:29] [INFO] ✅ Migrated: 007_create_criteria_table.php
+[2025-09-24 15:51:29] [INFO] ✅ Migrated: 008_create_appraisals_table.php
+[2025-09-24 15:51:29] [INFO] Incoming request | Context: {"method":"GET","uri":"\/","time":"2025-09-24 15:51:29","ip":"::1"}
+[2025-09-24 15:51:29] [INFO] Route matched: / (URL: http://localhost/ses_server/public/)
+[2025-09-24 15:51:29] [INFO] Incoming request | Context: {"method":"GET","uri":"\/","time":"2025-09-24 15:51:29","ip":"::1"}
+[2025-09-24 15:51:29] [INFO] Route matched: / (URL: http://localhost/ses_server/public/)
+[2025-09-24 15:53:36] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/register","time":"2025-09-24 15:53:36","ip":"::1"}
+[2025-09-24 15:53:36] [INFO] Route matched: /api/register (URL: http://localhost/ses_server/public/api/register)
+[2025-09-24 15:53:36] [INFO] User registered: dhanniel21@gmail.com
+[2025-09-24 15:53:49] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-09-24 15:53:49","ip":"::1"}
+[2025-09-24 15:53:49] [INFO] Route matched: /api/login (URL: http://localhost/ses_server/public/api/login)
+[2025-09-24 15:53:49] [INFO] User logged in: dhanniel21@gmail.com
+[2025-09-24 15:54:13] [INFO] Incoming request | Context: {"method":"GET","uri":"\/appraisal","time":"2025-09-24 15:54:13","ip":"::1"}
+[2025-09-24 15:54:13] [ERROR] Route not found for URL: http://localhost/ses_server/public/appraisal [GET]
+[2025-09-24 15:54:14] [INFO] Incoming request | Context: {"method":"GET","uri":"\/appraisal","time":"2025-09-24 15:54:14","ip":"::1"}
+[2025-09-24 15:54:14] [ERROR] Route not found for URL: http://localhost/ses_server/public/appraisal [GET]
+[2025-09-24 15:54:17] [INFO] Incoming request | Context: {"method":"GET","uri":"\/faculties","time":"2025-09-24 15:54:17","ip":"::1"}
+[2025-09-24 15:54:17] [ERROR] Route not found for URL: http://localhost/ses_server/public/faculties [GET]
+[2025-09-24 15:54:17] [INFO] Incoming request | Context: {"method":"GET","uri":"\/faculties","time":"2025-09-24 15:54:17","ip":"::1"}
+[2025-09-24 15:54:17] [ERROR] Route not found for URL: http://localhost/ses_server/public/faculties [GET]
+[2025-09-24 16:15:36] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/logout","time":"2025-09-24 16:15:36","ip":"::1"}
+[2025-09-24 16:15:36] [INFO] Route matched: /api/logout (URL: http://localhost/ses_server/public/api/logout)
+[2025-09-24 16:15:36] [INFO] Authorized access granted | Context: {"token":"lpjm419u1j9rbifjc6nuv97geq","ip":"::1"}
+[2025-09-24 16:15:36] [INFO] User logged out: Session token lpjm419u1j9rbifjc6nuv97geq
+[2025-09-24 16:15:49] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/visitor","time":"2025-09-24 16:15:49","ip":"::1"}
+[2025-09-24 16:15:49] [INFO] Route matched: /api/visitor (URL: http://localhost/ses_server/public/api/visitor)
+[2025-09-24 16:15:52] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/visitor","time":"2025-09-24 16:15:52","ip":"::1"}
+[2025-09-24 16:15:52] [INFO] Route matched: /api/visitor (URL: http://localhost/ses_server/public/api/visitor)
+[2025-09-24 16:16:11] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/visitor","time":"2025-09-24 16:16:11","ip":"::1"}
+[2025-09-24 16:16:11] [INFO] Route matched: /api/visitor (URL: http://localhost/ses_server/public/api/visitor)
+[2025-09-24 16:16:15] [INFO] Visitor logged in: de.2024/pt/0600
+[2025-09-24 16:16:49] [ERROR] cURL Error: Operation timed out after 60006 milliseconds with 0 bytes received
+[2025-09-24 16:16:52] [ERROR] cURL Error: Operation timed out after 60013 milliseconds with 0 bytes received
+[2025-09-24 16:37:30] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-09-24 16:37:30","ip":"::1"}
+[2025-09-24 16:37:30] [INFO] Route matched: /api/login (URL: http://localhost/ses_server/public/api/login)
+[2025-09-24 16:37:30] [INFO] User logged in: dhanniel21@gmail.com
+[2025-09-24 16:37:30] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-24 16:37:30","ip":"::1"}
+[2025-09-24 16:37:30] [ERROR] Route not found for URL: http://localhost/ses_server/public/api/visitors [GET]
+[2025-09-24 16:37:30] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-24 16:37:30","ip":"::1"}
+[2025-09-24 16:37:30] [ERROR] Route not found for URL: http://localhost/ses_server/public/api/visitors [GET]
+[2025-09-24 16:42:22] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-24 16:42:22","ip":"::1"}
+[2025-09-24 16:42:22] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-24 16:42:22] [INFO] Authorized access granted | Context: {"token":"eh95sjbuhj7jn8r8tjc25hsdct","ip":"::1"}
+[2025-09-24 16:42:22] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-24 16:42:22","ip":"::1"}
+[2025-09-24 16:42:22] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-24 16:42:22] [INFO] Authorized access granted | Context: {"token":"eh95sjbuhj7jn8r8tjc25hsdct","ip":"::1"}
+[2025-09-24 16:44:26] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-24 16:44:26","ip":"::1"}
+[2025-09-24 16:44:26] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-24 16:44:26] [INFO] Authorized access granted | Context: {"token":"eh95sjbuhj7jn8r8tjc25hsdct","ip":"::1"}
+[2025-09-24 16:44:26] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-24 16:44:26","ip":"::1"}
+[2025-09-24 16:44:26] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-24 16:44:26] [INFO] Authorized access granted | Context: {"token":"eh95sjbuhj7jn8r8tjc25hsdct","ip":"::1"}
+[2025-09-24 16:45:50] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-24 16:45:50","ip":"::1"}
+[2025-09-24 16:45:50] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-24 16:45:50] [INFO] Authorized access granted | Context: {"token":"eh95sjbuhj7jn8r8tjc25hsdct","ip":"::1"}
+[2025-09-24 16:45:50] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-24 16:45:50","ip":"::1"}
+[2025-09-24 16:45:50] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-24 16:45:50] [INFO] Authorized access granted | Context: {"token":"eh95sjbuhj7jn8r8tjc25hsdct","ip":"::1"}
+[2025-09-24 16:57:55] [INFO] Incoming request | Context: {"method":"GET","uri":"\/","time":"2025-09-24 16:57:55","ip":"::1"}
+[2025-09-24 16:57:55] [INFO] Route matched: / (URL: http://localhost/ses_server/public/)
+[2025-09-24 16:57:55] [INFO] Incoming request | Context: {"method":"GET","uri":"\/","time":"2025-09-24 16:57:55","ip":"::1"}
+[2025-09-24 16:57:55] [INFO] Route matched: / (URL: http://localhost/ses_server/public/)
+[2025-09-24 16:58:11] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/visitor","time":"2025-09-24 16:58:11","ip":"::1"}
+[2025-09-24 16:58:11] [INFO] Route matched: /api/visitor (URL: http://localhost/ses_server/public/api/visitor)
+[2025-09-24 16:58:15] [INFO] Visitor logged in: de.2022/3556
+[2025-09-24 16:58:36] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-09-24 16:58:36","ip":"::1"}
+[2025-09-24 16:58:36] [INFO] Route matched: /api/login (URL: http://localhost/ses_server/public/api/login)
+[2025-09-24 16:58:36] [INFO] User logged in: dhanniel21@gmail.com
+[2025-09-24 16:58:36] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-24 16:58:36","ip":"::1"}
+[2025-09-24 16:58:36] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-24 16:58:36] [INFO] Authorized access granted | Context: {"token":"c7l7p0cc7cna9k176rnkqu6qgr","ip":"::1"}
+[2025-09-24 16:58:36] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-24 16:58:36","ip":"::1"}
+[2025-09-24 16:58:36] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-24 16:58:36] [INFO] Authorized access granted | Context: {"token":"c7l7p0cc7cna9k176rnkqu6qgr","ip":"::1"}
+[2025-09-24 17:03:36] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-24 17:03:36","ip":"::1"}
+[2025-09-24 17:03:36] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-24 17:03:36] [INFO] Authorized access granted | Context: {"token":"c7l7p0cc7cna9k176rnkqu6qgr","ip":"::1"}
+[2025-09-25 10:38:19] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-25 10:38:19","ip":"::1"}
+[2025-09-25 10:38:19] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-25 10:38:19] [INFO] Authorized access granted | Context: {"token":"c7l7p0cc7cna9k176rnkqu6qgr","ip":"::1"}
+[2025-09-25 10:43:30] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-25 10:43:30","ip":"::1"}
+[2025-09-25 10:43:30] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-25 10:43:30] [INFO] Authorized access granted | Context: {"token":"c7l7p0cc7cna9k176rnkqu6qgr","ip":"::1"}
+[2025-09-25 10:48:29] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-25 10:48:29","ip":"::1"}
+[2025-09-25 10:48:29] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-25 10:48:29] [INFO] Authorized access granted | Context: {"token":"c7l7p0cc7cna9k176rnkqu6qgr","ip":"::1"}
+[2025-09-25 10:53:30] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-25 10:53:30","ip":"::1"}
+[2025-09-25 10:53:30] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-25 10:53:30] [INFO] Authorized access granted | Context: {"token":"c7l7p0cc7cna9k176rnkqu6qgr","ip":"::1"}
+[2025-09-25 10:58:29] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-25 10:58:29","ip":"::1"}
+[2025-09-25 10:58:29] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-25 10:58:29] [INFO] Authorized access granted | Context: {"token":"c7l7p0cc7cna9k176rnkqu6qgr","ip":"::1"}
+[2025-09-25 11:03:43] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-25 11:03:43","ip":"::1"}
+[2025-09-25 11:03:43] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-25 11:03:43] [INFO] Authorized access granted | Context: {"token":"c7l7p0cc7cna9k176rnkqu6qgr","ip":"::1"}
+[2025-09-25 11:08:48] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-25 11:08:48","ip":"::1"}
+[2025-09-25 11:08:48] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-25 11:08:48] [INFO] Authorized access granted | Context: {"token":"c7l7p0cc7cna9k176rnkqu6qgr","ip":"::1"}
+[2025-09-25 11:13:49] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-25 11:13:49","ip":"::1"}
+[2025-09-25 11:13:49] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-25 11:13:49] [INFO] Authorized access granted | Context: {"token":"c7l7p0cc7cna9k176rnkqu6qgr","ip":"::1"}
+[2025-09-25 11:18:49] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-25 11:18:49","ip":"::1"}
+[2025-09-25 11:18:49] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-25 11:18:49] [INFO] Authorized access granted | Context: {"token":"c7l7p0cc7cna9k176rnkqu6qgr","ip":"::1"}
+[2025-09-25 11:23:49] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-25 11:23:49","ip":"::1"}
+[2025-09-25 11:23:49] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-25 11:23:49] [INFO] Authorized access granted | Context: {"token":"c7l7p0cc7cna9k176rnkqu6qgr","ip":"::1"}
+[2025-09-25 11:28:49] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-25 11:28:49","ip":"::1"}
+[2025-09-25 11:28:49] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-25 11:28:50] [INFO] Authorized access granted | Context: {"token":"c7l7p0cc7cna9k176rnkqu6qgr","ip":"::1"}
+[2025-09-27 04:49:24] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-27 04:49:24","ip":"::1"}
+[2025-09-27 04:49:24] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-27 04:49:24] [INFO] Authorized access granted | Context: {"token":"c7l7p0cc7cna9k176rnkqu6qgr","ip":"::1"}
+[2025-09-27 04:53:24] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-27 04:53:24","ip":"::1"}
+[2025-09-27 04:53:24] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-27 04:53:24] [INFO] Authorized access granted | Context: {"token":"c7l7p0cc7cna9k176rnkqu6qgr","ip":"::1"}
+[2025-09-27 04:58:29] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-27 04:58:29","ip":"::1"}
+[2025-09-27 04:58:29] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-27 04:58:29] [INFO] Authorized access granted | Context: {"token":"c7l7p0cc7cna9k176rnkqu6qgr","ip":"::1"}
+[2025-09-27 05:10:57] [INFO] Incoming request | Context: {"method":"GET","uri":"\/","time":"2025-09-27 05:10:57","ip":"::1"}
+[2025-09-27 05:10:57] [INFO] Route matched: / (URL: http://localhost/ses_server/public/)
+[2025-09-27 05:10:57] [INFO] Incoming request | Context: {"method":"GET","uri":"\/","time":"2025-09-27 05:10:57","ip":"::1"}
+[2025-09-27 05:10:57] [INFO] Route matched: / (URL: http://localhost/ses_server/public/)
+[2025-09-27 05:11:08] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/login","time":"2025-09-27 05:11:08","ip":"::1"}
+[2025-09-27 05:11:08] [INFO] Route matched: /api/login (URL: http://localhost/ses_server/public/api/login)
+[2025-09-27 05:11:08] [INFO] User logged in: dhanniel21@gmail.com
+[2025-09-27 05:11:09] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-27 05:11:09","ip":"::1"}
+[2025-09-27 05:11:09] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-27 05:11:09] [INFO] Authorized access granted | Context: {"token":"s601vpilhf9eq9ghgo9s4fec6j","ip":"::1"}
+[2025-09-27 05:11:09] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-27 05:11:09","ip":"::1"}
+[2025-09-27 05:11:09] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-27 05:11:09] [INFO] Authorized access granted | Context: {"token":"s601vpilhf9eq9ghgo9s4fec6j","ip":"::1"}
+[2025-09-27 05:11:12] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-27 05:11:12","ip":"::1"}
+[2025-09-27 05:11:12] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-27 05:11:12] [INFO] Authorized access granted | Context: {"token":"s601vpilhf9eq9ghgo9s4fec6j","ip":"::1"}
+[2025-09-27 05:11:12] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-27 05:11:12","ip":"::1"}
+[2025-09-27 05:11:12] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-27 05:11:12] [INFO] Authorized access granted | Context: {"token":"s601vpilhf9eq9ghgo9s4fec6j","ip":"::1"}
+[2025-09-27 05:11:14] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-27 05:11:14","ip":"::1"}
+[2025-09-27 05:11:14] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-27 05:11:14] [INFO] Authorized access granted | Context: {"token":"s601vpilhf9eq9ghgo9s4fec6j","ip":"::1"}
+[2025-09-27 05:11:14] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-27 05:11:14","ip":"::1"}
+[2025-09-27 05:11:14] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-27 05:11:14] [INFO] Authorized access granted | Context: {"token":"s601vpilhf9eq9ghgo9s4fec6j","ip":"::1"}
+[2025-09-27 05:11:15] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-27 05:11:15","ip":"::1"}
+[2025-09-27 05:11:15] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-27 05:11:15] [INFO] Authorized access granted | Context: {"token":"s601vpilhf9eq9ghgo9s4fec6j","ip":"::1"}
+[2025-09-27 05:11:15] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-27 05:11:15","ip":"::1"}
+[2025-09-27 05:11:15] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-27 05:11:15] [INFO] Authorized access granted | Context: {"token":"s601vpilhf9eq9ghgo9s4fec6j","ip":"::1"}
+[2025-09-27 05:11:16] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-27 05:11:16","ip":"::1"}
+[2025-09-27 05:11:16] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-27 05:11:16] [INFO] Authorized access granted | Context: {"token":"s601vpilhf9eq9ghgo9s4fec6j","ip":"::1"}
+[2025-09-27 05:11:16] [INFO] Incoming request | Context: {"method":"GET","uri":"\/api\/visitors","time":"2025-09-27 05:11:16","ip":"::1"}
+[2025-09-27 05:11:16] [INFO] Route matched: /api/visitors (URL: http://localhost/ses_server/public/api/visitors)
+[2025-09-27 05:11:16] [INFO] Authorized access granted | Context: {"token":"s601vpilhf9eq9ghgo9s4fec6j","ip":"::1"}
+[2025-09-27 05:12:10] [INFO] Incoming request | Context: {"method":"GET","uri":"\/appraisal","time":"2025-09-27 05:12:10","ip":"::1"}
+[2025-09-27 05:12:10] [ERROR] Route not found for URL: http://localhost/ses_server/public/appraisal [GET]
+[2025-09-27 05:12:10] [INFO] Incoming request | Context: {"method":"GET","uri":"\/appraisal","time":"2025-09-27 05:12:10","ip":"::1"}
+[2025-09-27 05:12:10] [ERROR] Route not found for URL: http://localhost/ses_server/public/appraisal [GET]
+[2025-09-27 05:12:52] [INFO] Incoming request | Context: {"method":"POST","uri":"\/users","time":"2025-09-27 05:12:52","ip":"::1"}
+[2025-09-27 05:12:52] [ERROR] Route not found for URL: http://localhost/ses_server/public/users [POST]
+[2025-09-27 05:13:56] [INFO] Incoming request | Context: {"method":"POST","uri":"\/users","time":"2025-09-27 05:13:56","ip":"::1"}
+[2025-09-27 05:13:56] [ERROR] Route not found for URL: http://localhost/ses_server/public/users [POST]
+[2025-09-27 05:14:03] [INFO] Incoming request | Context: {"method":"POST","uri":"\/users","time":"2025-09-27 05:14:03","ip":"::1"}
+[2025-09-27 05:14:03] [ERROR] Route not found for URL: http://localhost/ses_server/public/users [POST]
+[2025-09-27 05:15:26] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/users","time":"2025-09-27 05:15:26","ip":"::1"}
+[2025-09-27 05:15:26] [INFO] Route matched: /api/users (URL: http://localhost/ses_server/public/api/users)
+[2025-09-27 05:15:26] [INFO] Authorized access granted | Context: {"token":"s601vpilhf9eq9ghgo9s4fec6j","ip":"::1"}
+[2025-09-27 05:20:06] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/appraisal","time":"2025-09-27 05:20:06","ip":"::1"}
+[2025-09-27 05:20:06] [ERROR] Route not found for URL: http://localhost/ses_server/public/api/appraisal [POST]
