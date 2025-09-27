@@ -101,6 +101,7 @@ class UserController
         }
     }
 
+<<<<<<< HEAD
     public function stream()
     {
         $this->userModel->stream();
@@ -108,6 +109,8 @@ class UserController
         exit;
     }
 
+=======
+>>>>>>> de57e2387d935cd83ab0a382a510e8718bacef2e
     private function getJsonBody(): array
     {
         return json_decode(file_get_contents('php://input'), true) ?? [];

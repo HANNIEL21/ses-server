@@ -40,6 +40,7 @@
 [2025-08-05 04:50:23] [INFO] Route matched: /api/logout
 [2025-08-05 04:50:23] [INFO] Authorized access granted | Context: {"token":"aam1k4gna4viijmabsdv60sgu5","ip":"::1"}
 [2025-08-05 04:50:23] [INFO] User logged out: Session token aam1k4gna4viijmabsdv60sgu5
+<<<<<<< HEAD
 [2025-08-05 05:14:30] [INFO] Incoming request | Context: {"method":"GET","uri":"\/ses_server\/public\/","time":"2025-08-05 05:14:30","ip":"::1"}
 [2025-08-05 05:14:30] [ERROR] Route not found: [GET] /ses_server/public
 [2025-08-05 05:14:46] [INFO] Incoming request | Context: {"method":"GET","uri":"\/ses_server\/public\/","time":"2025-08-05 05:14:46","ip":"::1"}
@@ -1105,3 +1106,5 @@
 [2025-09-27 05:15:26] [INFO] Authorized access granted | Context: {"token":"s601vpilhf9eq9ghgo9s4fec6j","ip":"::1"}
 [2025-09-27 05:20:06] [INFO] Incoming request | Context: {"method":"POST","uri":"\/api\/appraisal","time":"2025-09-27 05:20:06","ip":"::1"}
 [2025-09-27 05:20:06] [ERROR] Route not found for URL: http://localhost/ses_server/public/api/appraisal [POST]
+=======
+>>>>>>> de57e2387d935cd83ab0a382a510e8718bacef2e
